@@ -2,6 +2,16 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.2.9.1 — 2026-11-30
+
+README rewrite: the front door now describes what the skill can actually do at 1.2.9.0.
+
+- Both READMEs are restructured around five capabilities - draft, assemble and format, audit, revise and submit - and the six submission gates, instead of the 1.2.5-era feature list.
+- Counts corrected: 38 English and 40 Chinese references, 20 templates per language, plus the journal-template folder and the journal tooling.
+- New sections on registers (life science, AI/CS, mathematics, physics), the six-stage playbook, the measured style gate and the whitelist discipline.
+- Third-party attribution now names all three upstream projects (nature-skills Apache-2.0; anti-defensive-writing MIT; lieflat-less-ai-tone MIT).
+- Quick start gains journal assembly, register-specific drafting and the AI-tone gate as entry points; Verify lists the journal checker.
+
 ## 1.2.9.0 — 2026-11-30
 
 Discipline registers and the paper-writing playbook: the skill can now write a complete paper in a specific field, not only clean up sentences.

@@ -3,13 +3,13 @@
  "author": "Chuanyang Liu",
  "license": "NatSci-Writing-skills Non-Commercial License 1.0",
  "third_party": "nature-skills by Yuan Yizhe (Apache-2.0)",
- "version": "1.2.9.0",
+ "version": "1.2.9.1",
  "generated": "2026-11-30",
  "skills": [
   {
    "name": "natsci-writing",
    "language": "en",
-   "version": "1.2.9.0",
+   "version": "1.2.9.1",
    "references": 38,
    "templates": 20,
    "code_files": 2
@@ -17,7 +17,7 @@
   {
    "name": "natsci-writing-zh",
    "language": "zh",
-   "version": "1.2.9.0",
+   "version": "1.2.9.1",
    "references": 40,
    "templates": 20,
    "code_files": 2
@@ -25,7 +25,7 @@
  ],
  "totals": {
   "files": 185,
-  "bytes": 1591146
+  "bytes": 1596221
  },
  "files": [
   {
@@ -45,13 +45,13 @@
   },
   {
    "path": "CHANGELOG.md",
-   "bytes": 30597,
-   "sha256": "79efc3eb2a56e1475cae34f02b73537e31fb53ea7f4b8ab40ccb70f7b7b93c1c"
+   "bytes": 31474,
+   "sha256": "3e01f473fa08fa3600ba29166942c11d0d9fef1a9502500f750359949eb9a003"
   },
   {
    "path": "CITATION.cff",
    "bytes": 1066,
-   "sha256": "978f0a6a6aeb2a457df963c6f68d8c301b3f1f0d6d82464b0f554a6039bbd1e5"
+   "sha256": "34e1b51dbf6768878c1e758f6944ed51ed6c509ce8136e8cf8afc4f253fbdf8f"
   },
   {
    "path": "LICENSE",
@@ -80,13 +80,13 @@
   },
   {
    "path": "README.md",
-   "bytes": 20515,
-   "sha256": "17cfa8e9cbf3270b64dcf4dd1cf1dc32be12e3bd2a9b1e9786ab647578b99e8a"
+   "bytes": 23400,
+   "sha256": "8178ac89eba1efece7ce691f04dd279a94b18c3734a6a7dbe89e083f35dae3ce"
   },
   {
    "path": "README.zh-CN.md",
-   "bytes": 10808,
-   "sha256": "7ac35df07c958634fd13e034070c9f6bc28b152c94368d4d2966bf1994858314"
+   "bytes": 11871,
+   "sha256": "a5e32d8200c87fc21e4b2665cddcd21aea06e24a52ea12e8e7e6850dac25efe5"
   },
   {
    "path": "RELEASE_NOTES_v1.2.5.md",
@@ -136,7 +136,7 @@
   {
    "path": "VERSION",
    "bytes": 9,
-   "sha256": "cf3b5d2f3d99310141d363a72320c1841458830ea629f0cfcfed9a4c17c05aa8"
+   "sha256": "5ab6712dfb6a7d13bd1782ef0a59c503155f70de6eba77db69ba41feda68eac8"
   },
   {
    "path": "docs/ARCHITECTURE.md",
@@ -151,12 +151,12 @@
   {
    "path": "docs/COVERAGE-AUDIT.md",
    "bytes": 11414,
-   "sha256": "6f4ffec4415e0876b2d3baf3d9a873f400778046770454d7ad89579fe3d44260"
+   "sha256": "25cb7b53541ab05494c4bd0b4b7d28cdfdd7d38fde82603aa7e0b6cb72542cb4"
   },
   {
    "path": "docs/COVERAGE-AUDIT.zh-CN.md",
    "bytes": 10296,
-   "sha256": "d5ea6213831754e9e3368ab376c6d562a6440ab74f45785ef1acd1657c651f6e"
+   "sha256": "3731fcaeb237aaa62fdc9550ee33db645bf5d12c565d174147eb507f964d6673"
   },
   {
    "path": "docs/MIGRATION.md",
@@ -230,18 +230,18 @@
   },
   {
    "path": "skills/natsci-writing-zh/CHANGELOG.md",
-   "bytes": 7995,
-   "sha256": "8d3cf47353aa8b2f35f4d047e02a0e54790716852a029dcae5f680108179d5e2"
+   "bytes": 8117,
+   "sha256": "fe26489d8f628030879ae270608fedd372f990811b9dea71de1b6c3bfb07810f"
   },
   {
    "path": "skills/natsci-writing-zh/SKILL.md",
    "bytes": 60929,
-   "sha256": "e77f2e19c49adece049e57b994f829a55216a627cb2cc6e64683f07b7c2d7afb"
+   "sha256": "72fb604406930dcf0b8fa10dfcfef017e5fbcbcc35946cc03c30d9694531ac7d"
   },
   {
    "path": "skills/natsci-writing-zh/VERSION",
    "bytes": 8,
-   "sha256": "3a6be22ee1ddbe6195a0404ca3a9b81695120579b344b0115396664bade2f2d4"
+   "sha256": "b6847a834f0fc1d320bd2e81ccef04a80f54f86e3d515876f21716548fe7dfe2"
   },
   {
    "path": "skills/natsci-writing-zh/assets/code/figure_python.py",
@@ -555,18 +555,18 @@
   },
   {
    "path": "skills/natsci-writing/CHANGELOG.md",
-   "bytes": 7125,
-   "sha256": "4943296d4cbcb8aa8ccd32e33dd71795ce47a15d18ee0c388b7547e6d9b29f82"
+   "bytes": 7253,
+   "sha256": "9c3de99a3454c172224b438aa988716c2eb31279d04a0d9c67ac23f15c2b2ee0"
   },
   {
    "path": "skills/natsci-writing/SKILL.md",
    "bytes": 69168,
-   "sha256": "f7716481b43e4f6f09a0073f9ee74e08cff3039b10042c6086c6e5a1fdc4b334"
+   "sha256": "85ce7f79cbbe3627306eaf3bb73b21bef9fddb9a7fb1baeb7a8e3020d7c87515"
   },
   {
    "path": "skills/natsci-writing/VERSION",
    "bytes": 9,
-   "sha256": "cf3b5d2f3d99310141d363a72320c1841458830ea629f0cfcfed9a4c17c05aa8"
+   "sha256": "5ab6712dfb6a7d13bd1782ef0a59c503155f70de6eba77db69ba41feda68eac8"
   },
   {
    "path": "skills/natsci-writing/assets/code/figure_python.py",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.9.1 — 2026-11-30
+
+- README-level release: no reference changes; version files and frontmatter aligned at 1.2.9.1.
+
 ## 1.2.9.0 — 2026-11-30
 
 - Added references/discipline-registers.md (AI/CS, life sciences, mathematics, physics: evidence unit, verb ceiling, definition duty, failure modes, before/after) and references/paper-writing-playbook.md (six gated stages, failure taxonomy, director prompt), plus section 22.

@@ -1,5 +1,9 @@
 # 变更记录
 
+## 1.2.9.1 — 2026-11-30
+
+- 文档发布：参考文件无改动；版本文件与 frontmatter 对齐到 1.2.9.1。
+
 ## 1.2.9.0 — 2026-11-30
 
 - 新增 references/discipline-registers-zh.md（人工智能、生命科学、数学、物理：证据单位、动词上限、定义义务、失败模式、前后对照）与 references/paper-writing-playbook-zh.md（六阶段门禁、失败分类、导演提示词），以及第二十二节。
