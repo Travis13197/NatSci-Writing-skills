@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.9.0 — 2026-11-30
+
+- Added references/discipline-registers.md (AI/CS, life sciences, mathematics, physics: evidence unit, verb ceiling, definition duty, failure modes, before/after) and references/paper-writing-playbook.md (six gated stages, failure taxonomy, director prompt), plus section 22.
+- ai-tone-control.md adds the community tells that survive scrutiny and a "not tells" list that must not be edited away.
+
 ## 1.2.8.6 — 2026-11-30
 
 - ai-tone-control.md gains the Kobak et al. biomedical-abstract measurements, the model-generation drift caveat, five new sentence shapes and twelve-plus-twelve prompt lists.

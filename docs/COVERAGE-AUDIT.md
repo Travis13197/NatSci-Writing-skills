@@ -1,6 +1,6 @@
 # Coverage audit: what is integrated and what is not
 
-Version 1.2.8.5; updated 2026-11-30. This document answers whether the author's earlier writing/figure requirements, the latest nature-skills content, current journal AI policies and independent writing skills are organically integrated into NatSci-Writing-skills.
+Version 1.2.9.0; updated 2026-11-30. This document answers whether the author's earlier writing/figure requirements, the latest nature-skills content, current journal AI policies and independent writing skills are organically integrated into NatSci-Writing-skills.
 
 ## 1. Audit scope
 
@@ -44,6 +44,8 @@ Version 1.2.8.5; updated 2026-11-30. This document answers whether the author's 
 | Results as a discovery narrative | results-architecture; SKILL 20; paragraph contract | new in 1.2.8.2 |
 | AI tone, English | ai-tone-control; SKILL 21; ai-tone-prompt-pack | new in 1.2.8.5 |
 | AI tone, Chinese (whitelist) | ai-tone-control-zh; SKILL 二十一; translationese and structure rules | new in 1.2.8.5 |
+| Discipline registers | discipline-registers; SKILL 22 | new in 1.2.9.0 |
+| Complete-paper playbook | paper-writing-playbook; SKILL 22; six gates and the director prompt | new in 1.2.9.0 |
 | Proofreading and polish | proofreading-and-polish; SKILL 3.2; grammar-checker/polish integration | strengthened in 1.2.1 |
 | Reviewer response and peer review | revision-and-response (extended with taxonomy/severity/forensic consistency); manuscript-production | strengthened in 1.2.1 |
 | Data, code and materials | statistics-and-reporting-integrity (extended deposition/FAIR/RRID); data/code/materials template | strengthened in 1.2.1 |

@@ -2,6 +2,15 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.2.9.0 — 2026-11-30
+
+Discipline registers and the paper-writing playbook: the skill can now write a complete paper in a specific field, not only clean up sentences.
+
+- New references/discipline-registers.md and -zh: the register contract per field (evidence unit, verb ceiling, definition duty, assumed reader) for AI/computer science, life sciences, mathematics and physics, with field-specific AI-tone failure modes and before/after pairs, cross-field rules, and Chinese-journal conventions.
+- New references/paper-writing-playbook.md and -zh: six stages with one gate each - claim, evidence map, outline and claim ladder, paragraph contracts per section, sentence pass, assembly and format, twenty-item adversarial read - plus a failure taxonomy (section-shaped text, claim laundering, evidence inflation, citation decoration, hedge fog, template symmetry, process narration, recap prose) and a director prompt.
+- ai-tone-control.md gains the community-documented tells that survive scrutiny (false ranges, correlative overuse, equivocation seesaw, treadmill, uniform paragraph length, five-paragraph essay, puffery, placeholder nouns, absence of specifics) and, equally important, a "not tells here" list: curly quotes, Oxford commas, title case, emoji, perfect grammar, sentence-length variance, passive voice, nominalisation, terminological repetition and single punctuation marks must not be "fixed".
+- SKILL section 22 / 二十二 states the register-first rule and the playbook order.
+
 ## 1.2.8.6 — 2026-11-30
 
 Evidence pass on the English side, folded into the AI-tone release.

@@ -53,6 +53,8 @@ The agent then loads only the references needed for the current mode. This keeps
 | Journal templates | references/journal-templates-and-assembly.md; assets/journal-templates/ | Nature and Science specs, generated and official templates, assembly, format checking, six submission gates |
 | AI tone (English) | references/ai-tone-control.md | two-tier lexicon, ten sentence shapes, paragraph shapes, academic tells, prompt blocks |
 | AI tone (Chinese) | ai-tone-control-zh.md (zh skill) | whitelist method, three hard boundaries, eleven rules, five translationese structures, prompts |
+| Discipline registers | references/discipline-registers.md | AI/CS, life sciences, mathematics, physics: evidence unit, verb ceiling, definition duty, failure modes |
+| Writing playbook | references/paper-writing-playbook.md | six gated stages from claim to adversarial read, failure taxonomy, director prompt |
 | Data and HTML | references/html-and-data-verification.md | full-document revision, data authenticity, calculation checks |
 | Project specifics | seal-project.md, translation-validation.md, dimension-annotation.md | SEAL terminology, validation, annotation |
 | Prompt | references/academic-prompt-zh.md | reusable Chinese task prompt |

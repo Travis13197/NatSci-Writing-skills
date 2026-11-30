@@ -53,6 +53,8 @@ agent 先读 SKILL.md。SKILL.md 是操作手册而非百科：
 | 期刊模板 | references/journal-templates-and-assembly-zh.md；assets/journal-templates/ | Nature/Science 规格、生成与官方模板、组装与格式检查、六道投稿门 |
 | AI 腔（英文） | references/ai-tone-control.md | 两级词表、十种句式、段落结构、学术语境标记、提示词块 |
 | AI 腔（中文） | references/ai-tone-control-zh.md | 白名单方法、三条硬边界、十一条规则、五类翻译腔、提示词 |
+| 学科语域 | references/discipline-registers-zh.md | 人工智能、生命科学、数学、物理：证据单位、动词上限、定义义务、失败模式 |
+| 写作剧本 | references/paper-writing-playbook-zh.md | 从主张到对抗式通读的六阶段门禁、失败分类、导演提示词 |
 | 数据与 HTML | references/html-and-data-verification.md | 全文修订、数据真实性、计算核验 |
 | 专题 | seal-project.md、translation-validation.md、dimension-annotation.md | SEAL 术语、回译、注释 |
 | 提示词 | references/academic-prompt-zh.md | 可复用中文任务提示词 |

@@ -3,29 +3,29 @@
  "author": "Chuanyang Liu",
  "license": "NatSci-Writing-skills Non-Commercial License 1.0",
  "third_party": "nature-skills by Yuan Yizhe (Apache-2.0)",
- "version": "1.2.8.6",
+ "version": "1.2.9.0",
  "generated": "2026-11-30",
  "skills": [
   {
    "name": "natsci-writing",
    "language": "en",
-   "version": "1.2.8.6",
-   "references": 36,
+   "version": "1.2.9.0",
+   "references": 38,
    "templates": 20,
    "code_files": 2
   },
   {
    "name": "natsci-writing-zh",
    "language": "zh",
-   "version": "1.2.8.6",
-   "references": 38,
+   "version": "1.2.9.0",
+   "references": 40,
    "templates": 20,
    "code_files": 2
   }
  ],
  "totals": {
-  "files": 181,
-  "bytes": 1551159
+  "files": 185,
+  "bytes": 1591146
  },
  "files": [
   {
@@ -45,13 +45,13 @@
   },
   {
    "path": "CHANGELOG.md",
-   "bytes": 29096,
-   "sha256": "0cf609f441b073dad940cac336acebbd66105bbeff8b45c584bde99f2a1c2c2f"
+   "bytes": 30597,
+   "sha256": "79efc3eb2a56e1475cae34f02b73537e31fb53ea7f4b8ab40ccb70f7b7b93c1c"
   },
   {
    "path": "CITATION.cff",
    "bytes": 1066,
-   "sha256": "5bcc17fb434aef38bf3590dde42855aa86c32d27f734d8428722dd3b27c630f5"
+   "sha256": "978f0a6a6aeb2a457df963c6f68d8c301b3f1f0d6d82464b0f554a6039bbd1e5"
   },
   {
    "path": "LICENSE",
@@ -81,12 +81,12 @@
   {
    "path": "README.md",
    "bytes": 20515,
-   "sha256": "ede58824860e88e66efc81c051818fff97dc43047b8ca62edef1be3fb3c379d1"
+   "sha256": "17cfa8e9cbf3270b64dcf4dd1cf1dc32be12e3bd2a9b1e9786ab647578b99e8a"
   },
   {
    "path": "README.zh-CN.md",
    "bytes": 10808,
-   "sha256": "d68ac216536879c81691e8388325d900ec2622591d863974b3d4a8e9e62b4f73"
+   "sha256": "7ac35df07c958634fd13e034070c9f6bc28b152c94368d4d2966bf1994858314"
   },
   {
    "path": "RELEASE_NOTES_v1.2.5.md",
@@ -136,27 +136,27 @@
   {
    "path": "VERSION",
    "bytes": 9,
-   "sha256": "3063dccfaf3dac238d8fbf0ba206ce93a5a3d73065416220999829495ba7662a"
+   "sha256": "cf3b5d2f3d99310141d363a72320c1841458830ea629f0cfcfed9a4c17c05aa8"
   },
   {
    "path": "docs/ARCHITECTURE.md",
-   "bytes": 10133,
-   "sha256": "7e7718e54b1f805dce0628de1a9deaf98bb76cbd000d5ef49d3244ed3c3624fb"
+   "bytes": 10448,
+   "sha256": "6252bcf484610429af6ba270595ccda652cde1e90f5fe64855379a5c2b1fcfff"
   },
   {
    "path": "docs/ARCHITECTURE.zh-CN.md",
-   "bytes": 8755,
-   "sha256": "1906d224a8d2683aa525d5909803a5e4750ca833cda0847fdfb5ff7d8bf9409b"
+   "bytes": 9062,
+   "sha256": "d89df22f40a1c72af4b2383be72b0baa1709e4b77853227b602804a4e0627caf"
   },
   {
    "path": "docs/COVERAGE-AUDIT.md",
-   "bytes": 11222,
-   "sha256": "41c2948c4cec28af827ef6634393eb657ca087a7f0e777b53cec149d0f66f9ac"
+   "bytes": 11414,
+   "sha256": "6f4ffec4415e0876b2d3baf3d9a873f400778046770454d7ad89579fe3d44260"
   },
   {
    "path": "docs/COVERAGE-AUDIT.zh-CN.md",
-   "bytes": 10100,
-   "sha256": "fe7c16478c8a387f7e561d2e3a18c783475643e0b3a754ad3d37185d03063b7b"
+   "bytes": 10296,
+   "sha256": "d5ea6213831754e9e3368ab376c6d562a6440ab74f45785ef1acd1657c651f6e"
   },
   {
    "path": "docs/MIGRATION.md",
@@ -230,18 +230,18 @@
   },
   {
    "path": "skills/natsci-writing-zh/CHANGELOG.md",
-   "bytes": 7529,
-   "sha256": "7e207d886f976a0fcd9dff0a75bdb7f11fac26b35f51feb864d13e29a7fd43dc"
+   "bytes": 7995,
+   "sha256": "8d3cf47353aa8b2f35f4d047e02a0e54790716852a029dcae5f680108179d5e2"
   },
   {
    "path": "skills/natsci-writing-zh/SKILL.md",
-   "bytes": 58664,
-   "sha256": "5c2629227d846dab4b40113835156fe64aa71045125854ce182c718572f6ab9e"
+   "bytes": 60929,
+   "sha256": "e77f2e19c49adece049e57b994f829a55216a627cb2cc6e64683f07b7c2d7afb"
   },
   {
    "path": "skills/natsci-writing-zh/VERSION",
    "bytes": 8,
-   "sha256": "f8b7c5de24c6670ff1475e3b8f846f7218f855112721d7ce5d9600a011dc8969"
+   "sha256": "3a6be22ee1ddbe6195a0404ca3a9b81695120579b344b0115396664bade2f2d4"
   },
   {
    "path": "skills/natsci-writing-zh/assets/code/figure_python.py",
@@ -389,6 +389,11 @@
    "sha256": "879417b3d4d97a56961f3add12d7d4251becd9ffdde0e6a5635d5e4cb93b9404"
   },
   {
+   "path": "skills/natsci-writing-zh/references/discipline-registers-zh.md",
+   "bytes": 7301,
+   "sha256": "1c963b9a6dfa0e6e773dbcbc2ccd7ad08f5da905a00b4c085b58b6a796fdcf4c"
+  },
+  {
    "path": "skills/natsci-writing-zh/references/editorial-and-submission-zh.md",
    "bytes": 6913,
    "sha256": "df83eb92661769df84ff5ef160c549babe6c24a8e0646c045cbcd910c45eb396"
@@ -484,6 +489,11 @@
    "sha256": "b45004ea075ec650c7f12344c75158c11945dbe59a3e4e741632c84b83dc40f8"
   },
   {
+   "path": "skills/natsci-writing-zh/references/paper-writing-playbook-zh.md",
+   "bytes": 6187,
+   "sha256": "8b4ae6c9b0e3ac6c098796df86f450ff9a7cddb1aa6a18015f6b08cbdf78a3d0"
+  },
+  {
    "path": "skills/natsci-writing-zh/references/perspective-and-insight-zh.md",
    "bytes": 5507,
    "sha256": "64897e2f62fe544680ffec4b6c86305101c76006cf6065a9948f210951d1e6e4"
@@ -545,18 +555,18 @@
   },
   {
    "path": "skills/natsci-writing/CHANGELOG.md",
-   "bytes": 6695,
-   "sha256": "82d39ffa3dd067041459e5b7ac5dcdfee0d87d748a15fa312d984240715bad3a"
+   "bytes": 7125,
+   "sha256": "4943296d4cbcb8aa8ccd32e33dd71795ce47a15d18ee0c388b7547e6d9b29f82"
   },
   {
    "path": "skills/natsci-writing/SKILL.md",
-   "bytes": 66652,
-   "sha256": "91897d053da31c72bc31b512a81b9dc89549c508d680079da316a8c552d3aa71"
+   "bytes": 69168,
+   "sha256": "f7716481b43e4f6f09a0073f9ee74e08cff3039b10042c6086c6e5a1fdc4b334"
   },
   {
    "path": "skills/natsci-writing/VERSION",
    "bytes": 9,
-   "sha256": "3063dccfaf3dac238d8fbf0ba206ce93a5a3d73065416220999829495ba7662a"
+   "sha256": "cf3b5d2f3d99310141d363a72320c1841458830ea629f0cfcfed9a4c17c05aa8"
   },
   {
    "path": "skills/natsci-writing/assets/code/figure_python.py",
@@ -715,8 +725,8 @@
   },
   {
    "path": "skills/natsci-writing/references/ai-tone-control.md",
-   "bytes": 12287,
-   "sha256": "0bbbdaaa76eda2cb75a7b052bb9e539e5766260aaa0dc44e6c86345a1d0b9de8"
+   "bytes": 14722,
+   "sha256": "70c652bbd542085815f3390a62f17fcd4ce6c2a994c008afe38b2acfd65958df"
   },
   {
    "path": "skills/natsci-writing/references/ai-use-and-writing-integrity.md",
@@ -732,6 +742,11 @@
    "path": "skills/natsci-writing/references/dimension-annotation.md",
    "bytes": 15079,
    "sha256": "879417b3d4d97a56961f3add12d7d4251becd9ffdde0e6a5635d5e4cb93b9404"
+  },
+  {
+   "path": "skills/natsci-writing/references/discipline-registers.md",
+   "bytes": 8599,
+   "sha256": "9593fa325b52d4264e7bbebaec7a130a5bb7470e175f8541a86d373280e2edbe"
   },
   {
    "path": "skills/natsci-writing/references/editorial-and-submission.md",
@@ -822,6 +837,11 @@
    "path": "skills/natsci-writing/references/panel-layout-and-letter-placement.md",
    "bytes": 6703,
    "sha256": "887cc1ae267e1c25f9413307877582db7e286d29a06b0a4ae8a6202751ec2ec4"
+  },
+  {
+   "path": "skills/natsci-writing/references/paper-writing-playbook.md",
+   "bytes": 7277,
+   "sha256": "3f6c491c0d0a9aa7c9e9170c0dc98cb414456101a2166c5fb0da7064bfac01f2"
   },
   {
    "path": "skills/natsci-writing/references/perspective-and-insight.md",
