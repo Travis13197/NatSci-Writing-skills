@@ -1,6 +1,6 @@
 # 覆盖审计：已整合与未整合的内容
 
-版本 1.2.8.3；更新日期 2026-11-27。本文回答：作者此前的写作/图件要求、nature-skills 最新内容、当前期刊 AI 政策与独立写作 skill，是否已有机整合进 NatSci-Writing-skills。
+版本 1.2.8.5；更新日期 2026-11-30。本文回答：作者此前的写作/图件要求、nature-skills 最新内容、当前期刊 AI 政策与独立写作 skill，是否已有机整合进 NatSci-Writing-skills。
 
 ## 一、审计范围
 
@@ -42,6 +42,8 @@
 | 期刊模板与组装 | journal-templates-and-assembly-zh；SKILL 十八；规格、生成/官方模板、组装器与检查器 | 1.2.8.0 新增 |
 | 结果小标题语言 | results-heading-language-zh；SKILL 十九；标题审计 | 1.2.8.1 新增 |
 | 结果作为发现叙事 | results-architecture-zh；SKILL 二十；段落契约 | 1.2.8.2 新增 |
+| AI 腔（英文） | ai-tone-control；SKILL 二十一；ai-tone-prompt-pack | 1.2.8.5 新增 |
+| AI 腔（中文，白名单） | ai-tone-control-zh；SKILL 二十一；翻译腔与结构规则 | 1.2.8.5 新增 |
 | 校对与润色 | proofreading-and-polish；SKILL 3.2；grammar-checker/polish 整合 | 1.2.1 强化 |
 | 审稿与回复 | revision-and-response（新增分类/严重度/取证一致性）；manuscript-production | 1.2.1 强化 |
 | 数据、代码与材料 | statistics-and-reporting-integrity（新增存缴/FAIR/RRID）；数据/材料模板 | 1.2.1 强化 |

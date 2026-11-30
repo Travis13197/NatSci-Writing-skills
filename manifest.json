@@ -3,29 +3,29 @@
  "author": "Chuanyang Liu",
  "license": "NatSci-Writing-skills Non-Commercial License 1.0",
  "third_party": "nature-skills by Yuan Yizhe (Apache-2.0)",
- "version": "1.2.8.3",
- "generated": "2026-11-27",
+ "version": "1.2.8.5",
+ "generated": "2026-11-30",
  "skills": [
   {
    "name": "natsci-writing",
    "language": "en",
-   "version": "1.2.8.3",
-   "references": 35,
-   "templates": 19,
+   "version": "1.2.8.5",
+   "references": 36,
+   "templates": 20,
    "code_files": 2
   },
   {
    "name": "natsci-writing-zh",
    "language": "zh",
-   "version": "1.2.8.3",
-   "references": 37,
-   "templates": 19,
+   "version": "1.2.8.5",
+   "references": 38,
+   "templates": 20,
    "code_files": 2
   }
  ],
  "totals": {
-  "files": 175,
-  "bytes": 1503902
+  "files": 181,
+  "bytes": 1545013
  },
  "files": [
   {
@@ -45,13 +45,13 @@
   },
   {
    "path": "CHANGELOG.md",
-   "bytes": 25695,
-   "sha256": "dd2d5f08f15e5d1a52ee3951e5eccdd5842fbe0596f7ee3c633825872dce5aa3"
+   "bytes": 27670,
+   "sha256": "f8ec1d5725c50e1b9e693458776f88a532afa433e3426a0f0b288dcc0a37ac54"
   },
   {
    "path": "CITATION.cff",
    "bytes": 1066,
-   "sha256": "0c895c15764083a93eed1e6cf26be05ecafe1da58f92f7b5e53a4d36a7d5dce9"
+   "sha256": "9dcf41da640c2daf9563c2be0361a036be978d74e95a685873ca36347b98b153"
   },
   {
    "path": "LICENSE",
@@ -69,19 +69,24 @@
    "sha256": "fdf440e5214588d9edcdc1ec315cddbd8525fe509242c24989a8472d283325f4"
   },
   {
+   "path": "LICENSES/MIT-lieflat-less-ai-tone.txt",
+   "bytes": 1064,
+   "sha256": "ea0bb158cb3b86076842202461a9bef2bd96d560dc76b3ef5d7a2c0f326c55b9"
+  },
+  {
    "path": "NOTICE.md",
-   "bytes": 3139,
-   "sha256": "0af77d1fc15b487afd74f398e233c61e7b32353a145506afe3c37296ae03023f"
+   "bytes": 4001,
+   "sha256": "abf63cdbd9409634c353e026391e403e7ee75adc95de215fe25e3eaa35ac2181"
   },
   {
    "path": "README.md",
    "bytes": 20515,
-   "sha256": "47b1c9d50cb5b53db9f9fd933094d9f92431c7cf0b627797b4ea9b9fbbedd3c1"
+   "sha256": "5b18d9e16540bf772e76f9b1fd1bede3eb236cdc2dcee0acf5b06cb6a00994a1"
   },
   {
    "path": "README.zh-CN.md",
    "bytes": 10808,
-   "sha256": "6ef1933c2926b7f8f24f108c73328e4b01186e1deca6c35367f9f90369e0a32e"
+   "sha256": "74c39719ec39b225c5615196b66fdd8f21d6ab14086af97d03c9595c93340403"
   },
   {
    "path": "RELEASE_NOTES_v1.2.5.md",
@@ -124,29 +129,34 @@
    "sha256": "4b3f4938481beb6b2a45e50b73f53b756917c202f5e683cc9f7a5cb9b0aa66de"
   },
   {
+   "path": "RELEASE_NOTES_v1.2.8.5.md",
+   "bytes": 1932,
+   "sha256": "c311e8c317556bea299bbc4fb9f36e54c872132deb893a669e02d9838a2b4ca2"
+  },
+  {
    "path": "VERSION",
    "bytes": 9,
-   "sha256": "0c5c2a346733b71a2d6f58628ee7cd5134cea87a0daaa2ade29d83092c4b8f43"
+   "sha256": "bb6094db7147c771891d731779ee3eafc37720f21b1fe6730fa9aa4b69eefd9d"
   },
   {
    "path": "docs/ARCHITECTURE.md",
-   "bytes": 9834,
-   "sha256": "46734c5deb02da3f402f84113f25eff115e7f082db89e4928515e9069a37dd9d"
+   "bytes": 10133,
+   "sha256": "7e7718e54b1f805dce0628de1a9deaf98bb76cbd000d5ef49d3244ed3c3624fb"
   },
   {
    "path": "docs/ARCHITECTURE.zh-CN.md",
-   "bytes": 8475,
-   "sha256": "b0a65037734fa25ea7167f7471aa6f48084d02ca1e765b109792b88abffdb626"
+   "bytes": 8755,
+   "sha256": "1906d224a8d2683aa525d5909803a5e4750ca833cda0847fdfb5ff7d8bf9409b"
   },
   {
    "path": "docs/COVERAGE-AUDIT.md",
-   "bytes": 11009,
-   "sha256": "eafca820d485d9365a1243ac4ca6ff407604b691b251096ba2470126098953cd"
+   "bytes": 11222,
+   "sha256": "41c2948c4cec28af827ef6634393eb657ca087a7f0e777b53cec149d0f66f9ac"
   },
   {
    "path": "docs/COVERAGE-AUDIT.zh-CN.md",
-   "bytes": 9882,
-   "sha256": "bfaed3caa19d20d92491439780b727bc10cb3b9a0de8be7e9b1dd8158534ed36"
+   "bytes": 10100,
+   "sha256": "fe7c16478c8a387f7e561d2e3a18c783475643e0b3a754ad3d37185d03063b7b"
   },
   {
    "path": "docs/MIGRATION.md",
@@ -220,18 +230,18 @@
   },
   {
    "path": "skills/natsci-writing-zh/CHANGELOG.md",
-   "bytes": 6594,
-   "sha256": "d072e09306de850b79c8f6fc4b1ed864350c1200a749de6a052ac85c32f3554d"
+   "bytes": 7182,
+   "sha256": "8fc561afba171c69e83e474fda5e1e31671402626e18c7a076c631a0fa51f898"
   },
   {
    "path": "skills/natsci-writing-zh/SKILL.md",
-   "bytes": 56139,
-   "sha256": "e627a9d7627b282bc269d1ad9a04f3fa000ec503f53c5bf91bc3dcde05511325"
+   "bytes": 58664,
+   "sha256": "cbc1a6ed324237c21a474712d1339664c75122be8cd17f9dee0c8191486361ae"
   },
   {
    "path": "skills/natsci-writing-zh/VERSION",
    "bytes": 8,
-   "sha256": "512170ec387c0c05e2c88db9d794887a3536abea90a43b8b8d8c9025a70fa93f"
+   "sha256": "d5d4a68cb229d05d4b5248aa970fcc42c3825e5b6dd04e215bc53811e1be6563"
   },
   {
    "path": "skills/natsci-writing-zh/assets/code/figure_python.py",
@@ -257,6 +267,11 @@
    "path": "skills/natsci-writing-zh/assets/templates/ai-negative-checklist.md",
    "bytes": 1832,
    "sha256": "54185f99d0e8cf36f02d43ea558991f7715feb40ab8efbfea6a07b81c4673279"
+  },
+  {
+   "path": "skills/natsci-writing-zh/assets/templates/ai-tone-prompt-pack.md",
+   "bytes": 2837,
+   "sha256": "daeea01f2c14e6d87e057214394d8fb95cdae58fbc4ccc3495aa732430780ac9"
   },
   {
    "path": "skills/natsci-writing-zh/assets/templates/conceptual-figure-brief.md",
@@ -347,6 +362,11 @@
    "path": "skills/natsci-writing-zh/references/ai-figures-and-visual-integrity-zh.md",
    "bytes": 10635,
    "sha256": "c343f5f5042e7ec042b253aff4197974ace4c8cd1847e7f67f6de2320d26e453"
+  },
+  {
+   "path": "skills/natsci-writing-zh/references/ai-tone-control-zh.md",
+   "bytes": 11466,
+   "sha256": "a9baf762086a2d85628577181b19cf7914fa19e611eb99849dc9da89d384024d"
   },
   {
    "path": "skills/natsci-writing-zh/references/ai-use-and-writing-integrity-zh.md",
@@ -525,18 +545,18 @@
   },
   {
    "path": "skills/natsci-writing/CHANGELOG.md",
-   "bytes": 5921,
-   "sha256": "2fa1026eb06613fb4b8b7098849eacf6b81d83627501d36b34a8f489af7c0649"
+   "bytes": 6369,
+   "sha256": "fe25a77f18f12337dbe3946630b99c4dc1449d716d5aad3243ac0b952d16674c"
   },
   {
    "path": "skills/natsci-writing/SKILL.md",
-   "bytes": 63810,
-   "sha256": "99536534695b56789886fca248fd3de47dbcda4764f95e1779e1903061c2fe52"
+   "bytes": 66652,
+   "sha256": "56b1e204902c59c9d8bbf11e9924885fcc33748f22c02f22c9d652e9190f5211"
   },
   {
    "path": "skills/natsci-writing/VERSION",
    "bytes": 9,
-   "sha256": "0c5c2a346733b71a2d6f58628ee7cd5134cea87a0daaa2ade29d83092c4b8f43"
+   "sha256": "bb6094db7147c771891d731779ee3eafc37720f21b1fe6730fa9aa4b69eefd9d"
   },
   {
    "path": "skills/natsci-writing/assets/code/figure_python.py",
@@ -597,6 +617,11 @@
    "path": "skills/natsci-writing/assets/templates/ai-negative-checklist.md",
    "bytes": 2197,
    "sha256": "02d4b1516a286b34317e0e1de27bca13a2435f72361f120971b136c60157f80f"
+  },
+  {
+   "path": "skills/natsci-writing/assets/templates/ai-tone-prompt-pack.md",
+   "bytes": 2940,
+   "sha256": "dc1b399cc2e7bfc841cb1d0ce9f4810d7cab8d0fad3331393c8b95b56d1c2de2"
   },
   {
    "path": "skills/natsci-writing/assets/templates/conceptual-figure-brief.md",
@@ -687,6 +712,11 @@
    "path": "skills/natsci-writing/references/ai-figures-and-visual-integrity.md",
    "bytes": 12657,
    "sha256": "296942181c23727d0f42189dca139d74a384546c62f6d2a640fe360bdd0e0b80"
+  },
+  {
+   "path": "skills/natsci-writing/references/ai-tone-control.md",
+   "bytes": 8680,
+   "sha256": "87f35a2c2dc2604dd2d080c716dff597086f97a8fff9d5e79ce59f3fa1ba14d8"
   },
   {
    "path": "skills/natsci-writing/references/ai-use-and-writing-integrity.md",
@@ -870,8 +900,8 @@
   },
   {
    "path": "tools/check_prose_style.py",
-   "bytes": 17737,
-   "sha256": "96bb5b1921b2a8eb339b734106445022824d4ec0fd8ebbb95b629776beb34412"
+   "bytes": 19679,
+   "sha256": "b95f8d07196d1c6105179c581f8c97b142f31a15b15cd79c2f084defdf32b2fc"
   },
   {
    "path": "tools/fetch_journal_templates.py",

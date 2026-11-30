@@ -2,6 +2,17 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.2.8.5 — 2026-11-30
+
+AI-tone control release: an English catalogue, a Chinese whitelist system, and paste-ready prompts.
+
+- New references/ai-tone-control.md: two-tier English lexicon, ten sentence shapes with affirmative rewrites, paragraph and section shapes, academic-specific tells (Methods boilerplate, aim sentences, novelty inflation, hedged results), and positive/negative prompt blocks.
+- New references/ai-tone-control-zh.md: the whitelist method — three hard boundaries (information conservation, structure untouched, minimal edit), eleven rewrite rules (翻案腔, dense enumeration, adjacent-sentence isomorphism, dash abuse, colon abuse, ordinal headings, idealised personification, abstraction covering existing data, punchline openers, five translationese structures, zero-subject paragraph openings), the "not a reason to rewrite" list, academic-adapted guidance and prompts.
+- The Chinese rules and their corpus measurements come from the MIT-licensed **lieflat-less-ai-tone** project (300 AI articles, 1.18 M characters, five models; 329 human articles, 1.65 M characters); attribution is recorded in NOTICE.md and in the reference.
+- New templates ai-tone-prompt-pack.md (EN/ZH): negative block, positive block, revision prompt, acceptance list.
+- tools/check_prose_style.py gains the locatable subset: translationese connectors, "this means" restatements, topic shells, when-clauses, punchline openers, nominalised actions, ordinal headings, zero-subject openings, dense enumeration, long premodifiers; English meta-openers, "In recent years", aim sentences, "This underscores", empty intensifiers. A document-level 顿号 density metric is reported; the gate fires on per-clause density, not document density.
+- SKILL section 21 / 二十一 states the split between machine-checkable form and author judgement, and the rule that a new rule needs a locatable trigger, an information-preserving rewrite and evidence it is not human common usage.
+
 ## 1.2.8.3 — 2026-11-27
 
 Documentation synchronization release.

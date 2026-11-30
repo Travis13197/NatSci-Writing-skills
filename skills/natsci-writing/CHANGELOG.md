@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.8.5 — 2026-11-30
+
+- Added references/ai-tone-control.md (English AI-tone catalogue, two lexicon tiers, ten sentence shapes, academic tells, prompts) and section 21.
+- Added assets/templates/ai-tone-prompt-pack.md (negative block, positive block, revision prompt, acceptance).
+- check_prose_style.py gains the locatable English subset (meta-openers, aim sentences, "This underscores", empty intensifiers) and reports 顿号 density.
+
 ## 1.2.8.3 — 2026-11-27
 
 - Documentation sync: architecture and coverage docs describe the 1.2.7.0-1.2.8.2 layers and the journal tooling.

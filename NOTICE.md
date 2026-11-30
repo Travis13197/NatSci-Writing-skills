@@ -28,6 +28,16 @@ Version 1.2.7.0 and later integrate the open-source **anti-defensive-writing** s
 
 Adapted material — the press-release principle, narrative rules, experiment duties, default decision order and the pre-submission checklist — has been rewritten, merged with the author's calibration and integrity rules, translated into Chinese and integrated into `references/defensive-writing-and-argument-selection.md`. It is not a verbatim redistribution: the integrated text adds the rhetorical-hedging versus epistemic-calibration boundary, the measured gates and the per-section audit that the upstream skill does not contain. The MIT-licensed portions remain available under MIT.
 
+## Third-party attribution: lieflat-less-ai-tone
+
+Version 1.2.8.5 integrates the rule system and measurements of **lieflat-less-ai-tone**:
+
+- Original author: linhucong814-cyber
+- Repository: https://github.com/linhucong814-cyber/lieflat-less-ai-tone
+- License: MIT (text in LICENSES/MIT-lieflat-less-ai-tone.txt)
+
+Adapted material — the whitelist method, the eleven rewrite rules, the five translationese structures and the corpus measurements — has been rewritten for academic manuscripts, translated where necessary and integrated into `references/ai-tone-control-zh.md`. It is not a verbatim redistribution: the integrated text adds the academic section adaptation (abstract, results, discussion, methods, captions), the information-conservation boundary and the machine-check boundary that the upstream project describes for general writing.
+
 ## Citation
 
 A related paper is in preparation and will be updated when available. If you use NatSci-Writing-skills in your research, teaching or software, please cite the related paper (when published) and this repository. Citation metadata is in CITATION.cff.
