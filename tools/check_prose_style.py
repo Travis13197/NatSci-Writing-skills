@@ -48,6 +48,9 @@ EN_ERROR = [
     ("ai.in_recent_years", r"\bIn recent years\b"),
     ("ai.aim_sentence", r"\b(In this study|Here),? we (aim|seek|attempt) to\b"),
     ("ai.this_signals", r"\bThis (underscores|highlights|showcases|epitomizes|speaks to)\b"),
+    ("ai.additive_chain", r"(?m)^\s*(Additionally|Moreover|Furthermore),"),
+    ("ai.unsourced_attribution", r"\b(experts (argue|say|believe)|it is widely (regarded|believed)|studies have shown)\b"),
+    ("ai.era_filler", r"\b(in today's? (rapidly )?(evolving|changing) (landscape|world)|in the realm of|when it comes to)\b"),
 ]
 
 EN_ADVISORY = [
@@ -58,7 +61,8 @@ EN_ADVISORY = [
     ("ai.notably", r"\b(notably|importantly),\s"),
     ("ai.taken_together", r"(?m)^\s*(Taken together|Collectively,)\b"),
     ("ai.valuable_insight", r"\b(provides? (a )?(valuable|useful|new) (insight|perspective|framework)|sheds? light on)\b"),
-    ("ai.empty_intensifier", r"\b(truly|incredibly|remarkably|exceptionally|utterly)\b"),
+    ("ai.empty_intensifier", r"\b(truly|incredibly|remarkably|exceptionally|utterly)\b", "WARN"),
+    ("ai.dangling_ing", r",\s*(highlighting|underscoring|reflecting|emphasizing|showcasing)\b", "WARN"),
 ]
 
 ZH_ERROR = [

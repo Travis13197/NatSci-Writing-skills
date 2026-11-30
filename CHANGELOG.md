@@ -2,6 +2,16 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.2.8.6 — 2026-11-30
+
+Evidence pass on the English side, folded into the AI-tone release.
+
+- references/ai-tone-control.md now carries the one large biomedical measurement we have: Kobak et al., 15.1 million PubMed abstracts (2010-2024), at least 13.5% of 2024 abstracts LLM-assisted (up to 40% in some sub-corpora); excess frequency for delves (r = 28.0), underscores (13.8), showcasing (10.7); excess prevalence gaps for potential (0.052), findings (0.041), crucial (0.037); the ten most discriminative words (across, additionally, comprehensive, crucial, enhancing, exhibited, insights, notably, particularly, within; Delta = 0.134).
+- The reference now states the drift explicitly: the overused lexicon changes with model generation, so absence of a word is not evidence of human writing and a synonym of an overused word is not automatically safe.
+- Five sentence shapes added: dangling -ing clauses, synonym cycling, unsourced attribution ("experts argue"), era filler, sentence-initial additive chains.
+- Prompt lists rebuilt to twelve negative and twelve positive items, merging this skill's rules with the research pass (trailing -ing, additive chains, synonym cycling, unsourced attribution, asymmetry, one awkward-but-precise sentence).
+- tools/check_prose_style.py adds sentence-initial Additionally/Moreover/Furthermore chains, unsourced attribution, era filler (gate) and dangling -ing clauses (advisory).
+
 ## 1.2.8.5 — 2026-11-30
 
 AI-tone control release: an English catalogue, a Chinese whitelist system, and paste-ready prompts.

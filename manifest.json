@@ -3,13 +3,13 @@
  "author": "Chuanyang Liu",
  "license": "NatSci-Writing-skills Non-Commercial License 1.0",
  "third_party": "nature-skills by Yuan Yizhe (Apache-2.0)",
- "version": "1.2.8.5",
+ "version": "1.2.8.6",
  "generated": "2026-11-30",
  "skills": [
   {
    "name": "natsci-writing",
    "language": "en",
-   "version": "1.2.8.5",
+   "version": "1.2.8.6",
    "references": 36,
    "templates": 20,
    "code_files": 2
@@ -17,7 +17,7 @@
   {
    "name": "natsci-writing-zh",
    "language": "zh",
-   "version": "1.2.8.5",
+   "version": "1.2.8.6",
    "references": 38,
    "templates": 20,
    "code_files": 2
@@ -25,7 +25,7 @@
  ],
  "totals": {
   "files": 181,
-  "bytes": 1545013
+  "bytes": 1551159
  },
  "files": [
   {
@@ -45,13 +45,13 @@
   },
   {
    "path": "CHANGELOG.md",
-   "bytes": 27670,
-   "sha256": "f8ec1d5725c50e1b9e693458776f88a532afa433e3426a0f0b288dcc0a37ac54"
+   "bytes": 29096,
+   "sha256": "0cf609f441b073dad940cac336acebbd66105bbeff8b45c584bde99f2a1c2c2f"
   },
   {
    "path": "CITATION.cff",
    "bytes": 1066,
-   "sha256": "9dcf41da640c2daf9563c2be0361a036be978d74e95a685873ca36347b98b153"
+   "sha256": "5bcc17fb434aef38bf3590dde42855aa86c32d27f734d8428722dd3b27c630f5"
   },
   {
    "path": "LICENSE",
@@ -81,12 +81,12 @@
   {
    "path": "README.md",
    "bytes": 20515,
-   "sha256": "5b18d9e16540bf772e76f9b1fd1bede3eb236cdc2dcee0acf5b06cb6a00994a1"
+   "sha256": "ede58824860e88e66efc81c051818fff97dc43047b8ca62edef1be3fb3c379d1"
   },
   {
    "path": "README.zh-CN.md",
    "bytes": 10808,
-   "sha256": "74c39719ec39b225c5615196b66fdd8f21d6ab14086af97d03c9595c93340403"
+   "sha256": "d68ac216536879c81691e8388325d900ec2622591d863974b3d4a8e9e62b4f73"
   },
   {
    "path": "RELEASE_NOTES_v1.2.5.md",
@@ -136,7 +136,7 @@
   {
    "path": "VERSION",
    "bytes": 9,
-   "sha256": "bb6094db7147c771891d731779ee3eafc37720f21b1fe6730fa9aa4b69eefd9d"
+   "sha256": "3063dccfaf3dac238d8fbf0ba206ce93a5a3d73065416220999829495ba7662a"
   },
   {
    "path": "docs/ARCHITECTURE.md",
@@ -230,18 +230,18 @@
   },
   {
    "path": "skills/natsci-writing-zh/CHANGELOG.md",
-   "bytes": 7182,
-   "sha256": "8fc561afba171c69e83e474fda5e1e31671402626e18c7a076c631a0fa51f898"
+   "bytes": 7529,
+   "sha256": "7e207d886f976a0fcd9dff0a75bdb7f11fac26b35f51feb864d13e29a7fd43dc"
   },
   {
    "path": "skills/natsci-writing-zh/SKILL.md",
    "bytes": 58664,
-   "sha256": "cbc1a6ed324237c21a474712d1339664c75122be8cd17f9dee0c8191486361ae"
+   "sha256": "5c2629227d846dab4b40113835156fe64aa71045125854ce182c718572f6ab9e"
   },
   {
    "path": "skills/natsci-writing-zh/VERSION",
    "bytes": 8,
-   "sha256": "d5d4a68cb229d05d4b5248aa970fcc42c3825e5b6dd04e215bc53811e1be6563"
+   "sha256": "f8b7c5de24c6670ff1475e3b8f846f7218f855112721d7ce5d9600a011dc8969"
   },
   {
    "path": "skills/natsci-writing-zh/assets/code/figure_python.py",
@@ -545,18 +545,18 @@
   },
   {
    "path": "skills/natsci-writing/CHANGELOG.md",
-   "bytes": 6369,
-   "sha256": "fe25a77f18f12337dbe3946630b99c4dc1449d716d5aad3243ac0b952d16674c"
+   "bytes": 6695,
+   "sha256": "82d39ffa3dd067041459e5b7ac5dcdfee0d87d748a15fa312d984240715bad3a"
   },
   {
    "path": "skills/natsci-writing/SKILL.md",
    "bytes": 66652,
-   "sha256": "56b1e204902c59c9d8bbf11e9924885fcc33748f22c02f22c9d652e9190f5211"
+   "sha256": "91897d053da31c72bc31b512a81b9dc89549c508d680079da316a8c552d3aa71"
   },
   {
    "path": "skills/natsci-writing/VERSION",
    "bytes": 9,
-   "sha256": "bb6094db7147c771891d731779ee3eafc37720f21b1fe6730fa9aa4b69eefd9d"
+   "sha256": "3063dccfaf3dac238d8fbf0ba206ce93a5a3d73065416220999829495ba7662a"
   },
   {
    "path": "skills/natsci-writing/assets/code/figure_python.py",
@@ -715,8 +715,8 @@
   },
   {
    "path": "skills/natsci-writing/references/ai-tone-control.md",
-   "bytes": 8680,
-   "sha256": "87f35a2c2dc2604dd2d080c716dff597086f97a8fff9d5e79ce59f3fa1ba14d8"
+   "bytes": 12287,
+   "sha256": "0bbbdaaa76eda2cb75a7b052bb9e539e5766260aaa0dc44e6c86345a1d0b9de8"
   },
   {
    "path": "skills/natsci-writing/references/ai-use-and-writing-integrity.md",
@@ -900,8 +900,8 @@
   },
   {
    "path": "tools/check_prose_style.py",
-   "bytes": 19679,
-   "sha256": "b95f8d07196d1c6105179c581f8c97b142f31a15b15cd79c2f084defdf32b2fc"
+   "bytes": 20119,
+   "sha256": "d9db0bc4eb21dfd1f3fcc5c7ebd42534c0f60e71013bddf9e2578505dd662e82"
   },
   {
    "path": "tools/fetch_journal_templates.py",

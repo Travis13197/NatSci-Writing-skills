@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.8.6 — 2026-11-30
+
+- ai-tone-control.md gains the Kobak et al. biomedical-abstract measurements, the model-generation drift caveat, five new sentence shapes and twelve-plus-twelve prompt lists.
+- check_prose_style.py adds additive-chain, unsourced-attribution and era-filler rules plus a dangling -ing advisory.
+
 ## 1.2.8.5 — 2026-11-30
 
 - Added references/ai-tone-control.md (English AI-tone catalogue, two lexicon tiers, ten sentence shapes, academic tells, prompts) and section 21.
