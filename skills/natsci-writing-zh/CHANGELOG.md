@@ -1,5 +1,10 @@
 # 变更记录
 
+## 1.4.0.0 — 2026-12-12
+
+- 新增 references/peer-review-and-response-zh.md：十二轴、按稿判严重度、审稿人配置、四段式报告、二十一种策略、八种状态、修订与润色循环；第二十四节。
+- 新增模板 review-report.md、revision-task-table.md 与工具 tools/review_scaffold.py。
+
 ## 1.3.0.0 — 2026-12-12
 
 - 新增 references/chinese-pos-expression-audit-zh.md：七类中文词性与表达问题、十二步审计流程、机检与人工分界。

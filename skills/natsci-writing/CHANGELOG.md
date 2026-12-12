@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0.0 — 2026-12-12
+
+- Added references/peer-review-and-response.md: twelve axes, severity per manuscript, reviewer sets, four-part report, twenty-one strategies, eight statuses, revision and polish loops; section 24.
+- Added templates review-report.md and revision-task-table.md, and tools/review_scaffold.py.
+
 ## 1.3.0.0 — 2026-12-12
 
 - Added references/chinese-pos-expression-audit.md: seven classes of Chinese POS and expression defects, a twelve-step audit, and the machine-versus-judgement split, with Chinese examples.

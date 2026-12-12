@@ -2,6 +2,16 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.4.0.0 — 2026-12-12
+
+Peer review, response and polish release.
+
+- New references/peer-review-and-response.md and -zh: twelve concern axes with observed frequencies from 1,287 Nature PRFs (experimental-design 6776, figures 6379, claim-moderation 3824, novelty 3185, reproducibility 2751, writing 2513), a per-manuscript severity model, six reviewer-set fingerprints over nine method families, the four-part report, twenty-one response strategies in three groups, eight statuses and the revision loop.
+- New templates review-report.md (editor letter, reviewers with roles and confidence, synthesis, task table) and revision-task-table.md (strategies, statuses, location discipline), in both language sets.
+- New tool tools/review_scaffold.py: --manuscript detects method families and prints the reviewer set with a per-role scaffold; --comments assigns axes and builds the task table.
+- SKILL section 24 / 二十四: evidence anchoring, smallest-move rule, DRAFTED as the failure state, self-review before submission, and the polish order (argument, grammar, tone, format).
+- Provenance: taxonomy and frequencies distilled from the published description of nature-review-studio; no text or code copied.
+
 ## 1.3.0.0 — 2026-12-12
 
 Chinese POS-expression audit release, on top of the adopted 1.2.9.2-1.2.9.6 theory-Perspective line.

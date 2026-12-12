@@ -1,7 +1,7 @@
 # NatSci-Writing-skills  |  A production system for Nature/Science-level papers and figures
 
 **Author:** Chuanyang Liu  |  作者：Chuanyang Liu  
-**Version:** 1.3.0.0  |  版本：1.3.0.0  
+**Version:** 1.4.0.0  |  版本：1.4.0.0  
 **Citation:** a related paper is in preparation; please cite it and this repository when you use the skills.  |  引用：相关论文正在准备，使用本技能时请引用该论文与本仓库。
 
 You have data, figures and a claim, and the manuscript still needs an argument that survives review, evidence where readers can find it, figures that carry the paper, a journal format that matches the target, and prose that does not read as generated. This package organises those jobs into one production system for Nature/Science-level work in life science, biotechnology, bioinformatics, AI-for-science, and the mathematical and physical sciences.  |  你手上有数据、图和一个主张，但稿件还需要经得起审稿的论证、读者能找到的证据、能承载论文的图、与目标期刊一致的格式，以及不读起来像生成的文字。本包把这些工作组织成一套针对 Nature/Science 级别稿件的生产系统，覆盖生命科学、生物技术、生物信息学、AI-for-science，以及数理学科。
@@ -22,8 +22,8 @@ Everything runs from the folder: references, templates, journal specs and script
 
 | Skill | Language | Version | References | Templates | Folder |
 |---|---|---|---|---|---|
-| natsci-writing | English | 1.3.0.0 | 41 | 21 | skills/natsci-writing/ |
-| natsci-writing-zh | 中文 | 1.3.0.0 | 40 | 20 | skills/natsci-writing-zh/ |
+| natsci-writing | English | 1.4.0.0 | 42 | 23 | skills/natsci-writing/ |
+| natsci-writing-zh | 中文 | 1.4.0.0 | 40 | 20 | skills/natsci-writing-zh/ |
 
 ## What it can do  |  Skill 能做什么
 
@@ -48,6 +48,8 @@ Everything runs from the folder: references, templates, journal specs and script
 - **Remove AI tone, measurably.** Two tiers of English lexicon, ten sentence shapes, a Chinese whitelist of eleven rules and five translationese structures, plus rhythm metrics and a gate command.  |  可度量的去 AI 腔：英文两级词表与十种句式，中文十一条规则与五类翻译腔的白名单，外加节奏度量与门禁命令。
 - **Check defensive writing.** One limitation paragraph, no abstract caveat, and every hedge passing a deletion test; rhetorical hedging goes, epistemic calibration stays.  |  检查防御性写作：全文一段局限、摘要不留 caveat，每处限定过删除测试；修辞性减弱删掉，认识论校准保留。
 - **Audit Chinese grammar and expression.** Seven classes of part-of-speech and expression defects - verb weakening, 的 chains, preposition frames, broken clauses, collocation and register - with a twelve-step worksheet.  |  检查中文词性与表达：动词弱化、“的”字链、介词框架、成分残缺、搭配与语体七类，配十二步工作表。
+- **Review like a Nature referee.** Twelve concern axes with observed frequencies, a severity model, reviewer sets matched to the paper's fingerprint, and a four-part report (editor letter, reviewers with roles and confidence, synthesis, task table).  |  像 Nature 审稿人一样审：十二类关注轴与实测频次、严重度模型、按论文指纹配审稿人、四段式报告（编辑信、带角色与置信度的审稿人、综合、任务表）。
+- **Respond with an auditable table.** Twenty-one response strategies, eight statuses and a revision task table that separates what changed in the manuscript from what was only written in the letter.  |  用可核对的表回复：二十一种策略、八种状态、修订任务表，把“稿子里真改了”和“只在信里写了”分开。
 - **Audit AI writing and AI-assisted figures.** Disclosure, provenance, synthetic-image bans, licensing and the AI negative checklist.  |  检查 AI 写作与 AI 辅助图件：披露、溯源、合成图像禁令、许可与负面清单。
 
 ### Revise and submit  |  修改与投稿
@@ -110,8 +112,8 @@ Five ways to start:
 ## What is inside  |  包里有什么
 
 - **SKILL.md**: the operating manual with modes, standards, routing, registers and release gates (22 sections).  |  操作手册，写清交付模式、标准、路由、语域与发布门槛（22 节）。
-- **references/**: 41 English and 41 Chinese files covering editorial fit, innovation, main-text discipline, statistics, language taste, AI integrity, literature and citation, proofreading, Nature section craft, Perspective production, defensive writing, journal templates and assembly, results architecture and heading language, AI tone, discipline registers, the writing playbook, figure craft and project figure standards.  |  38 个英文、40 个中文参考文件，覆盖编辑契合、创新、正文纪律、统计、语言品味、AI 诚信、文献与引用、校对、Nature 章节写法、Perspective 生产、防御性写作、期刊模板与组装、结果章结构与标题语言、AI 腔、学科语域、写作剧本、图件技艺与项目图件规范。
-- **assets/templates/**: 21 working templates covering manuscript outline, figure contract, caption, response letter, data statements, terminology ledger, cover letter, innovation canvas, editorial audit, reporting checklist, figure evidence map, AI disclosure, search plan, delivery checklist, Perspective outline, editing log, conceptual-figure brief, AI-image provenance, AI negative checklist, the AI-tone prompt pack and the POS-expression audit worksheet.  |  20 个工作模板，覆盖论文提纲、图件合同、图注、回复信、数据声明、术语表、投稿信、创新画布、编辑审核、报告检查、图件证据地图、AI 披露、检索计划、交付清单、Perspective 提纲、编辑记录、概念图设计单、AI 图像溯源、AI 负面清单与去 AI 腔提示词包。
+- **references/**: 42 English and 42 Chinese files covering editorial fit, innovation, main-text discipline, statistics, language taste, AI integrity, literature and citation, proofreading, Nature section craft, Perspective production, defensive writing, journal templates and assembly, results architecture and heading language, AI tone, discipline registers, the writing playbook, figure craft and project figure standards.  |  38 个英文、40 个中文参考文件，覆盖编辑契合、创新、正文纪律、统计、语言品味、AI 诚信、文献与引用、校对、Nature 章节写法、Perspective 生产、防御性写作、期刊模板与组装、结果章结构与标题语言、AI 腔、学科语域、写作剧本、图件技艺与项目图件规范。
+- **assets/templates/**: 23 working templates covering manuscript outline, figure contract, caption, response letter, data statements, terminology ledger, cover letter, innovation canvas, editorial audit, reporting checklist, figure evidence map, AI disclosure, search plan, delivery checklist, Perspective outline, editing log, conceptual-figure brief, AI-image provenance, AI negative checklist, the AI-tone prompt pack, the POS-expression audit worksheet, the review report and the revision task table.  |  20 个工作模板，覆盖论文提纲、图件合同、图注、回复信、数据声明、术语表、投稿信、创新画布、编辑审核、报告检查、图件证据地图、AI 披露、检索计划、交付清单、Perspective 提纲、编辑记录、概念图设计单、AI 图像溯源、AI 负面清单与去 AI 腔提示词包。
 - **assets/journal-templates/**: Nature and Science specs, generated .docx/.tex templates, the official-template importer notes and the source registry.  |  期刊模板目录：Nature 与 Science 规格、生成的 .docx/.tex 模板、官方模板导入说明与来源登记。
 - **assets/code/**: tested Python and R starters that draw a three-panel figure and export SVG/PDF/600-dpi raster.  |  已测试的 Python 与 R 脚本，能画三联图并导出 SVG/PDF/600 dpi 图。
 - **tools/**: validator, prose-style checker with metrics and gates, installer, manifest builder, journal template generator, manuscript assembler, format checker, template importer and CI.  |  校验器、带度量与门禁的文风检查器、安装器、manifest 生成器、期刊模板生成器、稿件组装器、格式检查器、模板导入器与 CI。
@@ -160,7 +162,7 @@ Field- or workflow-specific modules such as paper-to-patent, paper-to-PPT, paper
 
 ## Version, license, provenance and citation  |  版本、许可、来源与引用
 
-Current version: 1.3.0.0 (2026-12-12).  |  当前版本 1.3.0.0（2026-12-05），版本记录见 CHANGELOG.md。
+Current version: 1.4.0.0 (2026-12-12).  |  当前版本 1.4.0.0（2026-12-05），版本记录见 CHANGELOG.md。
 
 **License:** source-available and free for non-commercial academic, research and teaching use; copy, modify and redistribute with attribution. Commercial or profit-generating use requires a separate written license. See LICENSE.  |  源码可用，非商业的学术、科研与教学用途免费；可以复制、修改、再分发，需要署名。商业或盈利性用途需要单独书面许可，详见 LICENSE。
 
