@@ -1,6 +1,6 @@
 # Coverage audit: what is integrated and what is not
 
-Version 1.4.0.0; updated 2026-12-12. This document answers whether the author's earlier writing/figure requirements, the latest nature-skills content, current journal AI policies and independent writing skills are organically integrated into NatSci-Writing-skills.
+Version 1.5.0.0; updated 2026-12-12. This document answers whether the author's earlier writing/figure requirements, the latest nature-skills content, current journal AI policies and independent writing skills are organically integrated into NatSci-Writing-skills.
 
 ## 1. Audit scope
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0.0 — 2026-12-12
+
+- chinese-pos-expression-audit.md rewritten to the six-lesson method: five steps, six lessons, five argument checks, output format; section 23 rewritten.
+- The defect checklist remains; the worksheet now carries the relation map and the routing table.
+
 ## 1.4.0.0 — 2026-12-12
 
 - Added references/peer-review-and-response.md: twelve axes, severity per manuscript, reviewer sets, four-part report, twenty-one strategies, eight statuses, revision and polish loops; section 24.

@@ -2,6 +2,15 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.5.0.0 — 2026-12-12
+
+Chinese expression audit rebuilt on the six-lesson method of the source skill.
+
+- references/chinese-pos-expression-audit.md and -zh rewritten: five-step procedure (state the meaning, map relations, read both senses, route the doubt, re-read the minimal repair), six lessons (word-class combination and layered modifiers; choice, channel, genre, audience; what/how/why writing, classification, premise and cause; coordination, progression, turn; rhetoric, analogy and metaphor; input, qualifiers, retrieval), five checks for argumentative prose, and the output format with confidence levels and a keep-list.
+- The seven-class defect checklist stays as a quick pass inside the same reference; the prose gate and its pos.* rules are unchanged.
+- Worksheet rewritten to the five-step map plus the routing table.
+- SKILL section 23 / 二十三 rewritten; the source repository (ditingdapeng/ThinkingLearning) is cited and the text is a rewrite, not a copy, because the source carries no licence.
+
 ## 1.4.0.0 — 2026-12-12
 
 Peer review, response and polish release.

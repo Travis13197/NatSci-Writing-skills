@@ -1,7 +1,7 @@
 # NatSci-Writing-skills  |  A production system for Nature/Science-level papers and figures
 
 **Author:** Chuanyang Liu  |  作者：Chuanyang Liu  
-**Version:** 1.4.0.0  |  版本：1.4.0.0  
+**Version:** 1.5.0.0  |  版本：1.5.0.0  
 **Citation:** a related paper is in preparation; please cite it and this repository when you use the skills.  |  引用：相关论文正在准备，使用本技能时请引用该论文与本仓库。
 
 You have data, figures and a claim, and the manuscript still needs an argument that survives review, evidence where readers can find it, figures that carry the paper, a journal format that matches the target, and prose that does not read as generated. This package organises those jobs into one production system for Nature/Science-level work in life science, biotechnology, bioinformatics, AI-for-science, and the mathematical and physical sciences.  |  你手上有数据、图和一个主张，但稿件还需要经得起审稿的论证、读者能找到的证据、能承载论文的图、与目标期刊一致的格式，以及不读起来像生成的文字。本包把这些工作组织成一套针对 Nature/Science 级别稿件的生产系统，覆盖生命科学、生物技术、生物信息学、AI-for-science，以及数理学科。
@@ -22,8 +22,8 @@ Everything runs from the folder: references, templates, journal specs and script
 
 | Skill | Language | Version | References | Templates | Folder |
 |---|---|---|---|---|---|
-| natsci-writing | English | 1.4.0.0 | 42 | 23 | skills/natsci-writing/ |
-| natsci-writing-zh | 中文 | 1.4.0.0 | 40 | 20 | skills/natsci-writing-zh/ |
+| natsci-writing | English | 1.5.0.0 | 42 | 23 | skills/natsci-writing/ |
+| natsci-writing-zh | 中文 | 1.5.0.0 | 40 | 20 | skills/natsci-writing-zh/ |
 
 ## What it can do  |  Skill 能做什么
 
@@ -47,7 +47,8 @@ Everything runs from the folder: references, templates, journal specs and script
 - **Audit statistics and integrity.** Independent unit, replication, exact n and P values, Reporting Summary, image integrity, data/code/materials statements.  |  检查独立实验单位、重复、精确 n 与 P、Reporting Summary、图像诚信、数据/代码/材料声明。
 - **Remove AI tone, measurably.** Two tiers of English lexicon, ten sentence shapes, a Chinese whitelist of eleven rules and five translationese structures, plus rhythm metrics and a gate command.  |  可度量的去 AI 腔：英文两级词表与十种句式，中文十一条规则与五类翻译腔的白名单，外加节奏度量与门禁命令。
 - **Check defensive writing.** One limitation paragraph, no abstract caveat, and every hedge passing a deletion test; rhetorical hedging goes, epistemic calibration stays.  |  检查防御性写作：全文一段局限、摘要不留 caveat，每处限定过删除测试；修辞性减弱删掉，认识论校准保留。
-- **Audit Chinese grammar and expression.** Seven classes of part-of-speech and expression defects - verb weakening, 的 chains, preposition frames, broken clauses, collocation and register - with a twelve-step worksheet.  |  检查中文词性与表达：动词弱化、“的”字链、介词框架、成分残缺、搭配与语体七类，配十二步工作表。
+- **Audit Chinese expression by part of speech.** A six-lesson method: map who does what and what each modifier attaches to, read both senses, route the doubt to the matching lesson, and return the smallest repair that keeps the meaning.  |  按词性审中文表达：六课法——先划谁做什么、每个修饰接回哪里，再试读字面与上下文两义，把疑点落到对应一课，最后给保留原意的最小改法。
+- **Catch the defect classes too.** Verb weakening, 的 chains, preposition frames, broken clauses and collocation are the quick checklist inside the same reference.  |  病征清单仍在同一参考文件里：动词弱化、“的”字链、介词框架、成分残缺与搭配。
 - **Review like a Nature referee.** Twelve concern axes with observed frequencies, a severity model, reviewer sets matched to the paper's fingerprint, and a four-part report (editor letter, reviewers with roles and confidence, synthesis, task table).  |  像 Nature 审稿人一样审：十二类关注轴与实测频次、严重度模型、按论文指纹配审稿人、四段式报告（编辑信、带角色与置信度的审稿人、综合、任务表）。
 - **Respond with an auditable table.** Twenty-one response strategies, eight statuses and a revision task table that separates what changed in the manuscript from what was only written in the letter.  |  用可核对的表回复：二十一种策略、八种状态、修订任务表，把“稿子里真改了”和“只在信里写了”分开。
 - **Audit AI writing and AI-assisted figures.** Disclosure, provenance, synthetic-image bans, licensing and the AI negative checklist.  |  检查 AI 写作与 AI 辅助图件：披露、溯源、合成图像禁令、许可与负面清单。
@@ -162,7 +163,7 @@ Field- or workflow-specific modules such as paper-to-patent, paper-to-PPT, paper
 
 ## Version, license, provenance and citation  |  版本、许可、来源与引用
 
-Current version: 1.4.0.0 (2026-12-12).  |  当前版本 1.4.0.0（2026-12-05），版本记录见 CHANGELOG.md。
+Current version: 1.5.0.0 (2026-12-12).  |  当前版本 1.5.0.0（2026-12-05），版本记录见 CHANGELOG.md。
 
 **License:** source-available and free for non-commercial academic, research and teaching use; copy, modify and redistribute with attribution. Commercial or profit-generating use requires a separate written license. See LICENSE.  |  源码可用，非商业的学术、科研与教学用途免费；可以复制、修改、再分发，需要署名。商业或盈利性用途需要单独书面许可，详见 LICENSE。
 
