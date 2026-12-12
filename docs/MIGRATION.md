@@ -54,6 +54,8 @@ python tools/install.py --target ~/.agents/skills --skills both
 ## 4. Compatibility
 
 - Frontmatter fields: name, description, metadata.version, metadata.system, metadata.language, metadata.companion. Unknown fields are harmless.
+- Version 1.2.9.4 keeps the same frontmatter schema and self-contained directory layout; version-aware package validation still requires both companion skills to match the package VERSION.
+- Perspective/theory references distinguish measurement comparability, predictions for assembled combinations and portability; they also specify falsifiable geometry and decision claims, separate evidence statuses and limit standardization to validated domains. Copy the complete skill directory so its referenced guidance and templates travel together.
 - References use relative links; no absolute paths.
 - Figure starter code requires matplotlib/pandas/numpy (Python) or ggplot2/patchwork (R), optional.
 - The measured corpus statistics are documented in the skill; the corpus itself is not shipped.

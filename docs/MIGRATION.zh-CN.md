@@ -54,6 +54,8 @@ python tools/install.py --target ~/.agents/skills --skills both
 ## 四、兼容性
 
 - frontmatter：name、description、metadata.version、metadata.system、metadata.language、metadata.companion；未知字段无害。
+- 1.2.9.4 沿用既有 frontmatter 字段和自包含目录布局；版本校验要求两个 companion 与包级 VERSION 一致。
+- Perspective/理论参考区分测量可比性、组装组合预测和可移植性；补充可证伪的几何与决策主张、证据状态区分，以及仅在已验证域内标准化的边界。复制完整技能目录，确保参考和模板一并迁移。
 - 参考文件用相对链接，无绝对路径。
 - 图件脚本可选依赖 matplotlib/pandas/numpy（Python）或 ggplot2/patchwork（R）。
 - 语料统计写在技能内，语料本身不分发。

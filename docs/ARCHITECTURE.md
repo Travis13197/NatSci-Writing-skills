@@ -34,7 +34,7 @@ The agent then loads only the references needed for the current mode. This keeps
 | Figure craft | references/figure-craft-and-information-density.md | multipanel evidence architecture, figure order, information density, vector schematics |
 | Nature section craft | references/nature-section-craft.md | abstract/Introduction/Results/Discussion moves, claim escalation, audits |
 | Perspective | references/perspective-and-insight.md | intellectual centre, discovery sequence, speculation, formal content |
-| Perspective production | references/nature-perspective-production.md | Nature format, six-section architecture, full paragraphs, evidence hierarchy, conceptual figures, editing modes |
+| Perspective production | references/nature-perspective-production.md | Nature format, six-section architecture, full paragraphs, evidence hierarchy, conceptual figures, editing modes; §13 covers authorized abstract-to-full-text repair, the task-to-measurement chain, comparability vs assembly prediction vs portability, falsifiable geometry and decision evidence |
 | Worked theory case | references/mirror-world-case-study.md | mirror-world hypothesis: six sections, Box/figures, mathematical objects, production lessons |
 | Literature and citation | references/literature-search-and-citation.md | search strategy, source hierarchy, screening, synthesis, citation verification |
 | AI integrity | references/ai-use-and-writing-integrity.md | authorship ban, disclosure, permitted/prohibited use, journal policy table |
@@ -47,7 +47,7 @@ The agent then loads only the references needed for the current mode. This keeps
 | Figure standards | references/figure-standards-nature-science.md | journal specs, caption grammar, statistical display |
 | Project figure overlay | figure-design-and-audit.md + panel-layout + colour audit + Baker standard + SEAL standard + R50 | author's geometry, colour, structure and release gates |
 | Research design | references/research-and-language.md | topic design, hypotheses, literature synthesis |
-| Defensive writing | references/defensive-writing-and-argument-selection.md | press-release principle, argument selection, experiment duties, rhetorical-hedging versus calibration, measured gates |
+| Defensive writing | references/defensive-writing-and-argument-selection.md | press-release principle, argument selection, experiment duties, rhetorical-hedging versus calibration, measured gates; empirical and theory claims have separate headline-evidence requirements |
 | Results architecture | references/results-architecture.md | six-move Results narrative, five-function paragraph contract, no software-list opening |
 | Results headings | references/results-heading-language.md | object/process/finding rule, 60-character and twelve-word limits, parallelism, no metaphor or slogan |
 | Journal templates | references/journal-templates-and-assembly.md; assets/journal-templates/ | Nature and Science specs, generated and official templates, assembly, format checking, six submission gates |

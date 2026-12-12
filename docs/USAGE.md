@@ -104,7 +104,7 @@ Preserve reviewer comments verbatim; classify each item; map to an action and a 
 
 ## 12. Perspective and author-fidelity gates
 
-- Perspective: one thesis, six sections, five-level evidence ledger, full paragraphs, no lists inside the argument, boundaries in one paragraph, 2–3 bold single-sentence insights per subsection, conceptual figures with legends at the end.
+- Perspective: one thesis, six sections, five-level evidence ledger, full paragraphs, no lists inside the argument, boundaries in one paragraph, 2–3 bold single-sentence insights per subsection, conceptual figures with legends at the end. Under authorized full-text revision, carry substantive abstract feedback through every affected location. For synthetic-biology theory, trace cellular task → parts → assembled circuit → chassis → measured output; separate measurement comparability, assembly prediction and portability; define geometry metrics, independent quantities, baselines and failure outcomes; distinguish theorem/corollary, hypothesis, published measurement and decision validation. Empirical headlines need numbers/comparisons/conditions; pure theory headlines need inspectable relations, assumptions, scope and falsifiable deductions, not a required empirical number.
 - Editing: agree on light polish / author-faithful expansion / structural rewrite / translation / tracked revision; protect the author's claim order and wording; copy the source; keep a change log.
 - Bilingual: identical claims, numbers, citations, certainty and emphasis; natural Chinese and matching academic English.
 

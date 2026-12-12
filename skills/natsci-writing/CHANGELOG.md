@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.2.9.6 — 2026-12-05
+
+- Added §13.3B, which starts from the target cell task and distinguishes molecular identity, model coordinates, biological state, readout and task score. A symbolic two-time reporter links same-unit pairing to success and derives an information-limited error bound. Independent observations assess predictive performance.
+- Specified versioned virtual-part queries, typed state interfaces, circuit–host attribution in both directions, constrained target-backward design, level-specific evidence and matched-budget comparisons with group holdouts. Linked §§4.0 and 4.4 to the new guidance.
+
+## 1.2.9.5 — 2026-12-02
+
+Added the sentence-level author-comment check to the main abstract playbook (§4.0), including biological referents, scope, design decisions and the distinction between performance bounds and statistical confidence.
+
+## 1.2.9.4 — 2026-12-02
+
+- Substantive abstract feedback now triggers an authorized whole-manuscript trace and repair. The synthetic-biology argument separates measurement comparability, assembly prediction and portability, and credits existing quantitative evidence across conditions and combinations.
+- Added testable geometry criteria and kept representation coordinates distinct from physical states, observables and engineering tasks. Prediction does not establish a physical manifold.
+- Distinguished falsifiable design, shaping and connection claims; theorem/corollary, hypothesis, published measurement and decision validation; and error bound, equivalence and target attainment. Standardization stays within validated domains.
+- Added high-level symbolic and ordinary reporter examples without operational detail. Updated the English Perspective reference, playbook, skill entry point and package release metadata in sync with Chinese.
+
+## 1.2.9.3 — 2026-12-01
+
+- Added guidance for field-level theory Perspectives. The SynBioMath example preserves the author's name, defines the design problem and follows gene switches through molecular assembly and circuits to devices and systems within scope.
+- Distinguished Boolean logic from ODE dynamics and connected formal relations to biological mechanisms, design choices and testable predictions. Paired examples and a reader-retell check trace the abstract's contribution through the headings, figures and outlook.
+- Scoped the headline-number rule to empirical comparisons. Theory claims trace to definitions, assumptions and deductions. Defined scientific predicates and justified necessary conditions retain their meaning.
+- Aligned the English and Chinese playbooks, discipline registers, writing prompts, defensive-writing guidance, Perspective outlines, entry points and standalone version metadata.
+
+## 1.2.9.2 — 2026-11-30
+
+- Release metadata aligned with the Chinese companion, which adds a semantic review for interdisciplinary manuscripts.
+
 ## 1.2.9.1 — 2026-11-30
 
 - README-level release: no reference changes; version files and frontmatter aligned at 1.2.9.1.

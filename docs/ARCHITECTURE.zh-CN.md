@@ -34,7 +34,7 @@ agent 先读 SKILL.md。SKILL.md 是操作手册而非百科：
 | 图件技艺 | references/figure-craft-and-information-density-zh.md | 多面板证据架构、图序、信息密度、矢量示意图 |
 | Nature 章节技艺 | references/nature-section-craft-zh.md | 摘要/引言/结果/讨论动作、断言升级、审核 |
 | Perspective | references/perspective-and-insight-zh.md | 智识中心、发现序列、推测、形式内容 |
-| Perspective 生产 | references/nature-perspective-production-zh.md | Nature 格式、六节结构、整段正文、证据层级、概念图、编辑模式 |
+| Perspective 生产 | references/nature-perspective-production-zh.md | Nature 格式、六节结构、整段正文、证据层级、概念图、编辑模式；第十三节说明摘要意见如何按授权贯穿全文，写清细胞任务至实测链条，区分测量可比性/组装预测/可移植性，并规定可证伪的几何与决策证据 |
 | 理论文章案例 | references/mirror-world-case-study-zh.md | 镜像世界假说：六节、Box/图、数学对象、生产经验 |
 | 文献与引用 | references/literature-search-and-citation-zh.md | 检索策略、来源层级、筛选、综合、引用核对 |
 | AI 诚信 | references/ai-use-and-writing-integrity-zh.md | 作者禁令、披露、允许/禁止用途、期刊政策表 |
@@ -47,7 +47,7 @@ agent 先读 SKILL.md。SKILL.md 是操作手册而非百科：
 | 图件标准 | references/figure-standards-nature-science.md | 期刊规格、图注语法、统计呈现 |
 | 项目图件叠加 | figure-design-and-audit.md + panel-layout + colour audit + Baker standard + SEAL standard + R50 | 作者项目的几何、颜色、结构与发布门槛 |
 | 课题设计 | references/research-and-language.md | 课题设计、假设、文献综合 |
-| 防御性写作 | references/defensive-writing-and-argument-selection-zh.md | 发布会原则、论证取舍、实验职责、修辞减弱与校准的边界、度量门 |
+| 防御性写作 | references/defensive-writing-and-argument-selection-zh.md | 发布会原则、论证取舍、实验职责、修辞减弱与校准的边界、度量门；分别规定实证稿和理论稿的头条证据 |
 | 结果章结构 | references/results-architecture-zh.md | 六步结果叙事、段落五功能契约、禁止软件清单开篇 |
 | 结果小标题 | references/results-heading-language-zh.md | 对象/过程/发现三分、60 字符 12 词上限、平行结构、禁隐喻口号 |
 | 期刊模板 | references/journal-templates-and-assembly-zh.md；assets/journal-templates/ | Nature/Science 规格、生成与官方模板、组装与格式检查、六道投稿门 |

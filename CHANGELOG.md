@@ -2,6 +2,41 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.2.9.6 — 2026-12-05
+
+- Added bilingual Perspective guidance in §13.3B that traces target cell tasks through parts, assembly and chassis to measured function. An inert two-time reporter shows how identical marginals admit different same-unit success fractions, with a lower bound of 25 percentage points on worst-case absolute error under the stated information constraint. Independent prediction tests assess model performance.
+- Distinguished molecular identity, model coordinates, biological state, observed readout and task score. Defined virtual parts as versioned queries anchored to independent measurements, with typed state interfaces and separate evidence for each direction of circuit–host attribution.
+- Specified forward explanation, constrained target-backward design, evidence endpoints by level, and equal-assay-budget comparisons against measured-part baselines with family, topology and chassis holdouts. Routed both main skill guides from §§4.0 and 4.4, synchronized version metadata and rebuilt the manifest.
+
+## 1.2.9.5 — 2026-12-02
+
+The English and Chinese main guides now contain a sentence-level theory-abstract check (§4.0): preserve the author’s order and scope, explain why the theory is needed before introducing existing models, define the new framework through biological quantities, and distinguish attainable performance bounds from confidence intervals.
+
+## 1.2.9.4 — 2026-12-02
+
+Refined the bilingual discipline-level theory Perspective workflow after a full structural rewrite.
+
+- Substantive abstract feedback now propagates through every affected manuscript location within the author's authorized revision scope; abstract-only edits leave other passages untouched and logged.
+- The synthetic-biology storyline makes cellular task → parts → assembled circuit → chassis context → measured output explicit. It distinguishes comparable measurements, predictions for assembled combinations and portability, while crediting existing quantitative evidence across conditions and combinations.
+- Added falsifiable criteria for representation geometry, including the metric, independent quantity, baseline, comparison and failure outcome. Predictive success is not evidence by itself for a physical manifold.
+- Separated design, shaping and connection claims and their evidence; theorem/corollary, empirical hypothesis, published measurement and decision validation; error bounds, equivalence and target attainment. Standardization is limited to validated domains.
+- Added high-level symbolic and ordinary fluorescence-reporter examples, explicitly scoped as non-dual-use conceptual illustrations. Synchronized companion skills, playbooks, entry points, package metadata and manifest.
+
+## 1.2.9.3 — 2026-12-01
+
+Discipline-level theory Perspective guidance for synthetic biology, aligned across the English and Chinese skills.
+
+- Added operational writing and review guidance for naming/scope, the synthetic-biology design objective, gene-switch states → inter-part assembly/circuits → Device/System, and the separate inferential roles of Boolean logic and ODEs.
+- Connected mathematical relations to molecular mechanisms and design decisions; added a counterexample and a worked SynBioMath example, including a concentration balance, a conditional prediction and a whole-manuscript review of substantive abstract comments.
+- Updated paper-writing playbooks, defensive-writing checks and Perspective outline templates. Empirical headline claims retain number/comparison/condition requirements; pure theory claims use definitions, assumptions, scope, derivation and falsifiable consequences without a required empirical headline number. Scientifically warranted causal predicates and necessary conditions remain available.
+- Synchronized README, citation/version metadata, skill changelogs, coverage/architecture/usage documentation and manifest for standalone compatibility.
+
+## 1.2.9.2 — 2026-11-30
+
+- The Chinese skill adds a semantic review for interdisciplinary manuscripts. Reviewers retell the abstract, identify terminology and referents, check symbols, units and assumptions against the system described, and trace predictions to evidence and falsifying observations.
+- The playbook distinguishes authorized structural rewriting from whitelist-only polish. A conceptual gene-switch example illustrates circuit topology before integrals and geometry as a testable hypothesis.
+- Package and companion versions are synchronized at 1.2.9.2.
+
 ## 1.2.9.1 — 2026-11-30
 
 README rewrite: the front door now describes what the skill can actually do at 1.2.9.0.
