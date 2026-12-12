@@ -55,6 +55,7 @@ The agent then loads only the references needed for the current mode. This keeps
 | AI tone (Chinese) | ai-tone-control-zh.md (zh skill) | whitelist method, three hard boundaries, eleven rules, five translationese structures, prompts |
 | Discipline registers | references/discipline-registers.md | AI/CS, life sciences, mathematics, physics: evidence unit, verb ceiling, definition duty, failure modes |
 | Writing playbook | references/paper-writing-playbook.md | six gated stages from claim to adversarial read, failure taxonomy, director prompt |
+| Chinese POS audit | references/chinese-pos-expression-audit.md | seven classes of word-class and expression defects, verb weakening first, twelve-step worksheet |
 | Data and HTML | references/html-and-data-verification.md | full-document revision, data authenticity, calculation checks |
 | Project specifics | seal-project.md, translation-validation.md, dimension-annotation.md | SEAL terminology, validation, annotation |
 | Prompt | references/academic-prompt-zh.md | reusable Chinese task prompt |

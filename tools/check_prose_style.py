@@ -100,6 +100,9 @@ ZH_ERROR = [
     ("ai.zh_translationese_topic", r"(对于[^，。]{2,15}来说|对[^，。]{2,15}而言|就[^，。]{2,15}而言|在[^，。]{2,12}方面)"),
     ("ai.zh_translationese_when", r"当[^，。]{2,20}(的时候|时)，"),
     ("ai.zh_ordinal_heading", r"(?m)^#{2,4}\s*[一二三四五六七八九十]+、"),
+    # 1.3.0.0 — POS/expression audit (chinese-pos-expression-audit)
+    ("pos.weak_verb", r"(进行|作出|给予|予以|加以)了?[^，。]{0,6}(分析|研究|评估|讨论|检查|优化|调整|处理|测量|比较|验证|构建|设计|改进|提升)"),
+    ("pos.prep_through", r"通过[^，。]{0,12}(的方式|的途径|的方法|的手段)"),
 ]
 
 ZH_ADVISORY = [
@@ -107,6 +110,9 @@ ZH_ADVISORY = [
     ("ai.zh_long_premodifier", r"(?:一个|一种|一套|这种|这个)[^，。、；：！？\n]{15,}的[\u4e00-\u9fff]{2,5}", "WARN"),
     ("ai.zh_zero_subject", r"(?m)^(?!这|那|其|此|它|他|她|我们|本文|本研究|上述)(听起来|看起来|看上去|值得注意的是|更重要的是|关键在于|问题在于|意味着|不难看出)", "WARN"),
     ("ai.zh_dunhao_dense", r"[^，。；：\n]{2,30}、[^，。；：\n]{1,25}、[^，。；：\n]{1,25}", "WARN"),
+    ("pos.empty_verb", r"(有着|存在着|具有)了?[^，。]{0,8}(不足|问题|优势|特点|特征|意义|价值)", "WARN"),
+    ("pos.prep_cause", r"由于[^，。]{0,15}的(原因|缘故)", "WARN"),
+    ("pos.colloquial", r"(搞|弄|挺|啥|咋|一下子)", "WARN"),
     ("defensive.zh_tiaojian", r"(由于(条件|时间|数据)限制|受限于|本研究的?不足)"),
     ("ai.zh_chubu", r"(初步(探索|研究|验证|实现)|尝试性地|尚属首次)"),
 ]

@@ -2,6 +2,17 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.3.0.0 — 2026-12-12
+
+Chinese POS-expression audit release, on top of the adopted 1.2.9.2-1.2.9.6 theory-Perspective line.
+
+- New references/chinese-pos-expression-audit.md and -zh: seven classes of part-of-speech and expression defects (A misused word class, B verb weakening, C particles and modifiers, D preposition frames, E clause structure, F collocation, G register), three discipline rules (only hit items; conserve information; keep structure), a twelve-step audit procedure and a machine-versus-judgement split.
+- Verb weakening leads the priority: 进行/作出/给予/予以/加以 + noun, abstract nouns as subjects (……的实现), 有着/存在着/具有, 起到/发挥……作用, stacked 是……的 — restore the verb and demote the noun.
+- New template assets/templates/pos-expression-audit-worksheet.md in both language sets: a ten-row worksheet with location, rewrite and a per-row completion column.
+- tools/check_prose_style.py adds the locatable subset: pos.weak_verb and pos.prep_through as errors; pos.empty_verb, pos.prep_cause and pos.colloquial as advisories.
+- SKILL section 23 / 二十三 states the order of work (grammar, then argument, then tone) and the judgement boundary.
+- Adopted content from the 1.2.9.2-1.2.9.6 delivery copy: theory-Perspective guidance (sections 4.0, 4.4, 13.3B), the two new figure references (grp-figure-production-lessons, panel-provenance-and-completeness) and the accompanying documentation.
+
 ## 1.2.9.6 — 2026-12-05
 
 - Added bilingual Perspective guidance in §13.3B that traces target cell tasks through parts, assembly and chassis to measured function. An inert two-time reporter shows how identical marginals admit different same-unit success fractions, with a lower bound of 25 percentage points on worst-case absolute error under the stated information constraint. Independent prediction tests assess model performance.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0.0 — 2026-12-12
+
+- Added references/chinese-pos-expression-audit.md: seven classes of Chinese POS and expression defects, a twelve-step audit, and the machine-versus-judgement split, with Chinese examples.
+- Added assets/templates/pos-expression-audit-worksheet.md and section 23.
+
 ## 1.2.9.6 — 2026-12-05
 
 - Added §13.3B, which starts from the target cell task and distinguishes molecular identity, model coordinates, biological state, readout and task score. A symbolic two-time reporter links same-unit pairing to success and derives an information-limited error bound. Independent observations assess predictive performance.

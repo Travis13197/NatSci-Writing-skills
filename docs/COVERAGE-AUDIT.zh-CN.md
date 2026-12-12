@@ -1,6 +1,6 @@
 # 覆盖审计：已整合与未整合的内容
 
-版本 1.2.9.4；更新日期 2026-12-02。本文回答：作者此前的写作/图件要求、nature-skills 最新内容、当前期刊 AI 政策与独立写作 skill，是否已有机整合进 NatSci-Writing-skills。
+版本 1.3.0.0；更新日期 2026-12-12。本文回答：作者此前的写作/图件要求、nature-skills 最新内容、当前期刊 AI 政策与独立写作 skill，是否已有机整合进 NatSci-Writing-skills。
 
 ## 一、审计范围
 
@@ -46,6 +46,7 @@
 | AI 腔（中文，白名单） | ai-tone-control-zh；SKILL 二十一；翻译腔与结构规则 | 1.2.8.5 新增 |
 | 学科语域 | discipline-registers-zh；SKILL 二十二 | 1.2.9.0 新增；1.2.9.3 扩展合成生物学理论示例 |
 | 完整论文剧本 | paper-writing-playbook-zh；SKILL 二十二；六道门与导演提示词 | 1.2.9.0 新增 |
+| 中文语法与表达 | chinese-pos-expression-audit-zh；SKILL 二十三；工作表；pos.* 规则 | 1.3.0.0 新增 |
 | 中文跨学科稿的语义审读 | paper-writing-playbook-zh 阶段 3；discipline-registers-zh；SKILL 二十二 | 1.2.9.2 新增 |
 | 学科级合成生物学理论 Perspective | 中英 nature-perspective-production 第十三节、双语写作剧本、SKILL/README、架构与迁移入口 | 1.2.9.4 精修：摘要主线按授权贯穿全文，区分可比性/组装预测/可移植性，提出可证伪的几何与范围内验证规则 |
 | 校对与润色 | proofreading-and-polish；SKILL 3.2；grammar-checker/polish 整合 | 1.2.1 强化 |

@@ -14,8 +14,8 @@ description: >-
   defensive-writing control (press-release principle, argument selection, experiment duties)
   and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.2.9.6"
-  updated: "2026-12-05"
+  version: "1.3.0.0"
+  updated: "2026-12-12"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
   language: "en"
@@ -478,6 +478,18 @@ AI tone is field-specific: a sentence that is cautious in biology can be empty i
 - **Record missing support.** For an empirical claim, identify the missing observation or comparison. For a theoretical claim, identify the missing assumption or step in the derivation. Keep open hypotheses at their stated evidence level.
 - **Failure taxonomy to check against**: section-shaped text, claim laundering, evidence inflation, citation decoration, hedge fog, template symmetry, process narration, recap prose.
 - **Director prompt.** When one model must produce the whole paper, give it the sequence explicitly (playbook section 6) rather than asking for 'a paper'.
+
+## 23. v1.3.0.0 Chinese POS-expression audit
+
+Chinese drafts carry a grammar layer that no tone rule reaches: part-of-speech misuse, verbs buried in nouns, redundant particles and preposition frames, broken clauses, collocation errors and register slips. Reference: chinese-pos-expression-audit.md (English) and chinese-pos-expression-audit-zh.md (Chinese); worksheet: pos-expression-audit-worksheet.md.
+
+- **Three rules.** Change only what a listed trigger names; conserve every fact, number, qualifier and causal link; leave sections, paragraphs, figures and citations where they are.
+- **Seven classes, in priority order.** A POS misuse; B verb weakening (highest, most common); C particles and modifiers; D preposition frames; E clause structure; F collocation; G register. Work A to G, then run the prose gate.
+- **Verb weakening first.** 进行/作出/给予/予以/加以 + noun, abstract nouns as subjects, 有着/存在着/具有, 起到/发挥……作用, stacked 是……的: restore the verb and demote the noun to object or adjunct.
+- **Particles and frames.** Break 的 chains of three or more and premodifiers over fifteen characters; mark adverbials with 地 and complements with 得; delete 对于……来说, 在……方面, 通过……的方式, 由于……的原因 when they carry no information.
+- **Order of work.** Grammar first, then argument, then tone. Polishing tone before grammar fixes a broken sentence into something that reads more generated.
+- **Machine versus judgement.** The checker reports the locatable subset (weak-verb frames, 通过……的方式, 由于……的原因, empty verbs, colloquial words). Collocation, extended word senses, measure words and register fit stay with the author, using the worksheet.
+- **Scope.** Every Chinese deliverable, and Chinese translations of English drafts; the English reference states the same rules with Chinese examples so bilingual teams audit the same way.
 
 ## 19. v1.2.8.1 Results subheading language
 
