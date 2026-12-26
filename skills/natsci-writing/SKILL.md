@@ -11,11 +11,13 @@ description: >-
   corpus-calibrated argument architecture, diction, hedging, figure conventions,
   editorial fit, statistics and reporting integrity, information architecture and
   end-to-end production workflows measured from 800+ Nature/Science papers. Includes
-  defensive-writing control (press-release principle, argument selection, experiment duties)
-  and measurable anti-AI-prose gates for English and Chinese drafts.
+  defensive-writing control (press-release principle, argument selection, experiment duties),
+  the author research standard (question- or finding-led title, four-layer abstract A1-A4,
+  three-paragraph introduction I1-I3, finding-sentence Results headings, B/Q/D/O/I paragraph
+  contract) and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.5.0.0"
-  updated: "2026-12-12"
+  version: "1.5.2.0"
+  updated: "2026-12-26"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
   language: "en"
@@ -23,6 +25,16 @@ metadata:
 ---
 
 # NatSci-Writing-skills — Nature/Science manuscript production (English)
+
+## Author writing standard | Original research, English and Chinese
+
+For every research article, complete rewrite or individual research section, read references/research-story-contract.md first; use assets/templates/research-story-audit.md and run python tools/check_research_story.py for structural checks. This author-approved contract supersedes inconsistent legacy advice, corpus medians and examples for the title, abstract, introduction and results. Binding journal rules, the current author scope and evidence integrity take priority. Do not transfer Nature Article restrictions to Nature Communications. No figure generation when the author requests placeholders or reuse only.
+
+1. **Title.** Ask the central scientific question or state the concrete insight a key result supports. Strip technical plans, implementation names and empty superlatives; keep necessary scope words; test the premise of a question.
+2. **Abstract.** A1 stakes, background and exact gap → A2 insight or hypothesis plus one sentence linking it to the design → A3 two or three decisive result sentences, near a third of the text, normally one or two quantitative anchors → A4 one answer sentence plus one specific field-level implication. Respect required reporting and meaningful negative results.
+3. **Introduction.** Three paragraphs by default. I1 context, origin, prior work and the open question. I2 the intellectual source and the new discriminating opportunity. I3 the central proposition and a concise study plan without announcing results.
+4. **Results.** Every heading is a complete finding with object, predicate, condition and outcome. Every substantive paragraph supplies B (background), Q (motivation), D (comparison or design), O (observation) and I (bounded interpretation); functions may share sentences; never rely on the heading or the next paragraph for a missing function.
+5. **Gate.** Apply the audit template paragraph by paragraph; run the checker where appropriate (structure only). Recheck that title, abstract, introduction, results and discussion answer the same question. No invented evidence, no boilerplate moves.
 
 ## Purpose and scope
 
@@ -508,34 +520,16 @@ Reviewing and answering reviews are one workflow with two ends. Reference: peer-
 - **Reviewing ethics.** Judge the submitted paper, not the paper you would have written; separate wrong from would-be-stronger; no citation coercion; confidential comments to the editor only for ethics, misconduct and conflicts.
 - **Tool.** python tools/review_scaffold.py --manuscript draft.md prints the reviewer set and a per-role scaffold; --comments review.txt builds the task table with axes assigned.
 
-## 19. v1.2.8.1 Results subheading language
+## 19. Results subheading language | author revision
 
-A Results subheading is a scientific label, not a compressed finding slogan. It must name the object or system and the measured process or outcome in the paper's own terminology; it must survive removal of the figure. Read references/results-heading-language.md before drafting or revising Results.
+Read references/results-heading-language.md; the governing style for original research is references/research-story-contract.md section 4. A Results heading is a complete declarative sentence in sentence case, generally without final punctuation: concrete object, meaningful condition or contrast, explicit predicate, measured outcome, direction and essential qualifier. Technical labels, noun-only headings, local shorthand, compressed technical phrases, unsupported mechanistic verbs and universal negatives inferred from non-significance fail. A real negative outcome can lead. Preserve the comparator under a venue cap. Introductory definitions precede local abbreviations. Audit each heading independently of the paragraph audit.
 
-- Name a concrete object plus a measured process/outcome; a noun phrase is usually enough.
-- Keep at or below 60 characters and twelve words; keep grammatical form parallel across subsections.
-- Do not use verb-only slogans, metaphors, undefined local shorthand, We/Here/This study, or questions.
-- Do not use a term in a heading before it is defined in the text.
-- A causal heading requires a causal design; otherwise use a descriptive heading.
-- The heading must match the figure legend title and the panel evidence.
-- Audit headings separately from the prose gate; the prose checker does not evaluate headings.
+Bad: Analysis of colony dynamics; Stress-mediated reproductive loss; Model construction.
+Good: Simulated colonies stopped breeding before their last residents died; Prediction errors rose at sites outside the training region.
 
-Bad: Rules bias exploration and folding; Route horizon reshapes endpoints.
-Good: Peptide growth in structure space; Route scoring changes terminal structures.
+## 20. Results as a discovery narrative | author revision
 
-## 20. v1.2.8.2 Results as a discovery narrative
-
-A Results section is a sequence of scientific questions, not a pipeline report. Read references/results-architecture.md before drafting or revising Results.
-
-- Open with existence: one concrete example and what it demonstrates, then how general it is.
-- Move to mechanism: change one causal ingredient and show that path and endpoint change.
-- Add diversity: the process that creates variation, and how products change.
-- Separate known from unassigned coverage; report both.
-- State whether a template or target is required, with controls.
-- End with a boundary: a case series, stability window or failure mode.
-- Each subsection carries question, design, observation, interpretation and boundary.
-- Do not start a Results section with software, parameters or an analysis inventory.
-- Results headings are complete statements or noun phrases, 40-60 characters; completeness over brevity.
+Read references/results-architecture.md; the governing style for original research is references/research-story-contract.md section 4. The six historical evidence roles are optional choices, not six compulsory headings; select only the steps that move this paper's argument. Every substantive paragraph - including a second or third paragraph under one heading - independently supplies B (background), Q (motivation), D (comparison or design), O (observation) and I (bounded interpretation). Functions may share a sentence. Never rely on the heading or the next paragraph to supply a missing function, and never print B/Q/D/O/I labels. Combine overlapping clauses naturally and revise failed paragraphs individually. For an assay or model, name the biological property the test established and the boundary of transfer. Preserve limitations that change the claim.
 
 
 

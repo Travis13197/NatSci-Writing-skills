@@ -2,6 +2,16 @@
 
 All notable changes to NatSci-Writing-skills are documented here. The system follows semantic versioning.
 
+## 1.5.2.0 — 2026-12-26
+
+Author research-writing standard for title, abstract, introduction and results, adopted from the NatSci_Writing_author revision packs.
+
+- New references/research-story-contract.md: the governing standard for original research — title as question or supported insight; abstract layers A1-A4; exactly three introduction paragraphs I1-I3; Results headings as complete findings and every substantive paragraph supplying B (background), Q (motivation), D (design), O (observation) and I (interpretation); five review checks.
+- New references/author-release-checks.md, assets/templates/research-story-audit.md and tools/check_research_story.py (structural check only; meaning stays with the author).
+- Superseded reference files replaced by the author revisions: results-heading-language, results-architecture, nature-section-craft, manuscript-production, manuscript-outline, editorial-audit. Noun-phrase Results headings, 60-character caps and six compulsory Results moves are retired for original research; the six evidence roles are optional choices.
+- SKILL gains the "Author writing standard" block and rewritten sections 19/20; the Chinese skill carries research-story-contract-zh, author-release-checks-zh, rewritten results references and notices in the section-craft and manuscript-production files.
+- Counts: 44 English and 44 Chinese references, 24 templates per language.
+
 ## 1.5.0.0 — 2026-12-12
 
 Chinese expression audit rebuilt on the six-lesson method of the source skill.

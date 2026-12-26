@@ -2,35 +2,13 @@
 
 Version 1.2.1; updated 2026-11-23. Read when drafting or rebuilding the four core sections of a Nature-style research article. This file distils corpus-derived Nature section guidance; journal instructions and the paper's evidence always take precedence. Pair with manuscript-production.md, main-text-and-information-architecture.md and journal-style-evidence.md.
 
-## 1. Abstract: the shortest evidence chain
+## 1. Abstract: four layers, one answerable question
 
-Do not write the abstract as a compressed Introduction or a catalogue of experiments. Compress the paper into the shortest chain that makes the discovery understandable, credible and consequential:
-
-~~~text
-precise problem or gap -> what the study does to resolve it -> main discovery
--> decisive support or boundary -> what the discovery establishes -> why it matters
-~~~
-
-Move order (combine when the word limit requires):
-1. Known phenomenon or important problem.
-2. Precise unresolved question.
-3. Study design or conceptual move used to answer it.
-4. Main discovery.
-5. One or two critical supporting findings or boundaries.
-6. Conceptual, technical or field-level implication.
-
-Rules:
-- The centre of gravity is "we found X", not "we evaluated many models and datasets" or "we propose a framework".
-- Spend only enough background to make the gap intelligible.
-- Describe the method only at the level needed to see why the design answers the question; omit learning rates, hardware, routine splits and dataset inventories unless they define the discovery.
-- Choose one central claim and at most one or two supports; do not give every Results subsection a sentence.
-- Include a number only when it defines, supports or bounds the central claim.
-- End with what the finding changes or enables within the tested scope, not with "the method performs well".
-- Read the abstract with method and dataset names hidden; if the discovery and its importance disappear, it is organised around implementation rather than insight.
+Follow research-story-contract.md. Write A1 context, stakes and precise unknown. A2 explains the insight or hypothesis, followed by a single design sentence derived from it. A3 carries the main observations in 2–3 sentences near one third of the abstract. Prefer one or two necessary quantities. A4 uses one sentence to answer the question and another to name a concrete implication. Preserve mandatory reporting and essential inference boundaries. Do the method-hidden test: can the discovery still be understood?
 
 ## 2. Introduction: convergence, exact gap, late answer
 
-Build a narrowing argument:
+Use three paragraphs. I1 must end with the open question. I2 traces the intellectual origin of the opportunity and its link to that question. I3 gives the scientific proposition and planned comparison without results. Build a narrowing argument:
 
 ~~~text
 important problem -> specific phenomenon or difficulty -> what existing approaches establish
@@ -52,7 +30,7 @@ Rules:
 Results is an escalating evidence chain, not a chronological notebook or a dashboard.
 
 - Each subsection answers a new scientific question and adds an independent inference.
-- Open with the question and why the comparison answers it; then design, observation with statistics, and inference.
+- State the finding in each heading. In EVERY paragraph, establish the context and why the comparison matters, identify the design, report an observation, then draw the bounded inference (B/Q/D/O/I). No technique-only or setup-only paragraphs.
 - Keep a bounded local explanation in Results when it directly resolves the experiment just reported; reserve cross-result, literature and broader implications for Discussion.
 - Keep robustness in the main text when it establishes or materially bounds a claim; route reassurance-only checks to Extended Data/SI.
 - Do not bury conclusion-changing negative results or boundary conditions in SI.
@@ -98,6 +76,7 @@ Build a claim-location map: introduce / demonstrate / interpret / synthesise / s
 Flag units that add background without narrowing, list studies without constructing known–unknown, introduce the solution too early, claim novelty through adjectives, preview a Result with no question, or motivate a question the Results never answer.
 
 **Results claim ladder**
+- Have you audited each individual paragraph and pointed to all five functions within its own text?
 - Does each subsection answer a new question?
 - Is each central claim supported by a comparison, ablation or boundary test?
 - Are controls and negative results visible where they matter?

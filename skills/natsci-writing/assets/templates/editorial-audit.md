@@ -29,6 +29,16 @@
 - Unsupported adjectives/universal claims removed:
 - Boundary stated:
 
+## Research-story checks | Complete research-story-audit.md
+
+- Title remains compelling and answerable without implementation detail:
+- Abstract A1–A4, result sentence range and quantitative anchors checked:
+- Three Introduction paragraphs with distinct jobs, no early verdict:
+- Every Results heading is a scientific finding; every paragraph has its own B/Q/D/O/I evidence:
+- Claims bounded by negative evidence, relevant source, denominator and strongest alternative:
+- No new graphics if the author restricted the task to original assets or placeholders:
+- Authorised exceptions, reasons and any unresolved input:
+
 ## Package consistency
 
 - Title / abstract / cover letter / significance statement agree:

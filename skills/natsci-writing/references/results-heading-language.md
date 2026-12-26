@@ -1,33 +1,19 @@
-# Results subheadings: object, process, finding
+# Results headings | Write the result in a complete sentence
 
-Version 1.0; added in NatSci-Writing-skills 1.2.8.1 (2026-11-27).
+Use research-story-contract.md for the governing research-article style in English and Chinese. Earlier preferences for noun phrases and a universal 60-character maximum are superseded. A concise stand-alone scientific finding takes precedence, subject to an actual journal cap.
 
-A Results subheading is a scientific label, not a compressed slogan. It tells a reader who has not read the paper what system was examined and what was measured. The heading must remain understandable when the figure is removed.
+1. Name the organism, cohort, material, outcome or scientific relation. Give a predicate, a measured change or direction, and the essential condition or contrast. Name a grammatical object when the verb calls for one. Prefer sentence case and omit the terminal full stop. A result title answers a question; the paper title can ask one.
+2. An establishment or validation section tells the reader what became possible or what specific feature the system reproduced. Avoid headings that report only a method, software, step, evaluation type or abbreviation.
+3. A mechanistic verb requires the corresponding design. If the evidence is observational, state the measured relationship. A failure to reject a null is not proof of equivalence. A model assumption is not a biological finding.
+4. Avoid local jargon, slogans, ambiguous pronouns and strings of nouns. When space is tight, narrow the claim and preserve the scientific objects. Keep grammar parallel when that helps; never force identical syntax.
+5. Read all headings without the figures. A reader must see the succession of findings. Verify every verb, comparison and qualifier against the corresponding text and source evidence.
 
-## Rules
+## Editing examples (hypothetical contrasts, not empirical claims)
 
-1. Name the object or system and the measured process or outcome.
-2. Use nouns from the paper's terminology ledger: peptide growth, terminal structures, CATH topologies, reaction pools, fold enrichment, dose response, MD stability.
-3. Avoid verb-only slogans, metaphors, undefined local shorthand and nominalized abstract nouns.
-4. Keep the heading at or below 60 characters and at or below twelve words.
-5. Do not open with We, Here, This study or a question; do not use title case.
-6. Match the evidence: descriptive headings may state a measured pattern; causal headings require a causal design.
-7. Keep grammatical form parallel across Results subsections.
-8. Order headings as system, perturbation, structural breadth, reaction conditions, controls, boundary.
-9. Do not use a term in a heading before it is defined in the text.
-10. If the heading cannot be clear in 60 characters, shorten the claim, not the object.
+- “Analysis of colony dynamics” → “Simulated colonies stopped breeding before their last residents died”.
+- “Model construction” → “The model reproduced the decline but missed the population peak” only with a matched, validated comparison.
+- “Stress-mediated reproductive loss” → “Females in the high-stress group produced smaller litters” only when litter size was actually measured. A different endpoint requires a different sentence.
+- “Cross-site performance” → “Prediction errors rose at sites outside the training region”.
+- “压力轴介导生育率衰减” → “在相同观察期内，高应激组的雌鼠产仔窝次较少”仅适用于实际测量的窝次。
 
-## Bad and good forms
-
-- Rules bias exploration and folding -> Peptide growth in structure space
-- Route horizon reshapes endpoints -> Route scoring changes terminal structures
-- A structural atlas of 414 endpoints -> Endpoints occupy 44 CATH topologies
-- Open reaction pools sustain folds -> Reaction pools sustain structural lineages
-- Controls isolate rule-driven folding -> Fold enrichment survives controls
-- Prebiotic chemistry and stability -> Dose response and MD stability
-
-The bad forms fail because the subject is missing, a local metaphor is treated as a term, the verb promises more than the design, or the heading names a method rather than a finding. The good forms name a concrete object and a measured outcome without inventing a second vocabulary.
-
-## Audit
-
-List every Results H3 and answer: what object, what measurement, what condition? If one answer is missing, rewrite. Then check length, parallelism and consistency with the figure legend title. Heading audit is separate from the prose-style gate.
+Do not reuse a specific example across manuscripts. Use the actual measured contrast, test it with the object–predicate–outcome–condition audit, then check B/Q/D/O/I in each underlying paragraph.

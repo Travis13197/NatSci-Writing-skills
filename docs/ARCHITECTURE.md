@@ -57,6 +57,7 @@ The agent then loads only the references needed for the current mode. This keeps
 | Writing playbook | references/paper-writing-playbook.md | six gated stages from claim to adversarial read, failure taxonomy, director prompt |
 | Chinese POS audit | references/chinese-pos-expression-audit.md | six-lesson method: relations, two readings, routing, minimal repair; defect checklist included |
 | Peer review and response | references/peer-review-and-response.md | twelve axes, severity model, reviewer sets, four-part report, twenty-one strategies, eight statuses |
+| Author research standard | references/research-story-contract.md | title, A1-A4 abstract, I1-I3 introduction, finding headings, B/Q/D/O/I paragraphs; release checks and audit tool |
 | Data and HTML | references/html-and-data-verification.md | full-document revision, data authenticity, calculation checks |
 | Project specifics | seal-project.md, translation-validation.md, dimension-annotation.md | SEAL terminology, validation, annotation |
 | Prompt | references/academic-prompt-zh.md | reusable Chinese task prompt |

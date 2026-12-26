@@ -1,0 +1,27 @@
+# Author release checks | 作者研究论文默认规则
+
+## A reader should be able to retell the finding
+
+Use this for every original research request. Respect the user’s current scope. A section-only task requires only the relevant checks. Current journal requirements and evidential integrity outrank a preferred count. Quantitative thresholds support judgement and are not a promise of acceptance.
+
+1. **Title**. Write down the surprising observation, the scientific unknown and the decisive answer before choosing words. Remove the software and implementation clause. Could a colleague still name the phenomenon, its scope and the outcome? Does the question assume an intention, choice, irreversible fate or causal effect that was never measured? The title should be answerable by pointing to a specific result. Keep a named historical case separate from an inspired simulation. Use a question for the paper when it clarifies the puzzle. Use a declarative finding for each Results heading.
+2. **Abstract**. A1 begins with the context and stakes, then names a gap the results can actually answer. A2 links an insight, hypothesis or retrospective proposition to one design sentence. A3 reports 2–3 sentences of results near one third of the abstract, normally 1–2 quantitative anchors. A4 contains an answer followed by a distinct, usable consequence. Record the source, cohort, estimand, essential assumption and denominator for each quantitative anchor. Identify case versus series in the sentence itself. Do not merge unrelated values into a single anchor or promote a lower bound to a measured rate. Do not invent statistics for a qualitative paper. Document any exception to this budget in the audit file.
+3. **Introduction**. I1 moves from the origin of a puzzle and prior work to the unanswered question. I2 shows why a new perspective can discriminate between two possible explanations. I3 states the authors’ idea and the measured comparison. No result announcement by default. Use a new technology as motivation only if the study uses it or the text clearly distinguishes opportunity from actual method.
+4. **Results**. Read the headings together as a succession of concrete discoveries. Write a separate B/Q/D/O/I row for every substantive paragraph: context, reason to ask, actual test, observed answer with source, interpretation at the proper scale. Under a single heading, a second paragraph may test an alternative or define a failure boundary. The paragraph must still give its own reason and evidence. A function may share a clause; never fill every box with the entire paragraph. Vary sentence openings and logic. Compare the quantities that the design actually pairs. Keep unexpected and contradictory controls in view.
+5. **Final English and Chinese pass**. Check titles and findings against the strongest counterexample. Distinguish a difference between groups from a change within individuals, a count from a rate, the fraction of a later cohort from the fraction surviving from an earlier one, an intervention request from a verified exposure and a conditional bound from a confidence interval. Check all figure and table callouts, supplementary items, captions, citations, equations, links and declarations against the exact exported draft. If old images only are authorised, verify their provenance and retain the bytes. Do not draw substitutes. For placeholders, state which evidence belongs there without inventing it.
+
+## Resource-rich extinction priority
+
+If the author identifies resource-rich population collapse as the central problem, perform one additional release check: read the title, abstract, Introduction and first two Results headings without the later sections. They must already answer why reproductive continuity failed under the stated material conditions. Move cohort replacement, numerical rebound and resident identity after that answer unless the author explicitly chose continuity as the primary question. Keep “choice” as a motivating phrase only when intention was not measured, and state the measured proxy next to the claim.
+
+## 中文起草与返工
+
+标题先问“最让读者意外的事实是什么，在哪个对象中成立”。方法名称可删而发现仍清晰。问题式标题应能在结果中找到直接答案。引言不要把“还没人用我们的工具”当成科学问题。摘要的两处数字若来自不同队列，必须以文字分清单例和总体；上界、下界、实测值、模型预测和假设不能混成同一种结论。引言第一段负责把读者带到未知，第二段讲洞见从何而来及其判别力，第三段说明准备怎样检验，默认不提前公布答案。
+
+结果小标题示例（仅示范句法）：把“温度响应分析”改成“浅色路段午后表面温度较低，行人高度的气温差较小”。配对街区的横截面比较不能写成“改铺路面后温度下降”，未测辐射或人体指标也不能宣布热暴露已经改善。另一个例子是“植被覆盖恢复时原有植株仍大量缺失”。需要在相同样地比较原覆盖与末期覆盖，并追踪最初标记的植株，才能支撑两层结论。以上例子均不得作为事实移植到其他稿件。
+
+逐段追问：这个现象为什么值得追问？做了哪项能回答它的比较？观察到了什么？它改变了哪种解释？一旦换了对象、时间、对照或证据类型，就要把变动写明。读完结果后，讨论须解释最强替代解释和下一项可判别的测量。哲学洞见应改变读者在数据里寻找的东西。
+
+## Markdown audit map
+
+Use one map per language. Bind the normalized draft hash and sentence order. Each map includes title_result_line, introduction_roles (three nonempty descriptions), numeric_anchors (verbatim abstract tokens), anchor_evidence (one object for each token with token, cohort, estimand, source, assumptions), layers and paragraphs. Each paragraph record includes line, heading, B, Q, D, O, I and source. The title locator is a 1-based Markdown line that contains the corresponding Results evidence. Record spellings of numerals, named identifiers and any additional numerical quantities in a separate numeric_review note. One changed sentence invalidates the previous hash. Check word budgets, names and grammar manually after using the structural tool. Never clear author fields by deleting the warning alone.

@@ -57,6 +57,7 @@ agent 先读 SKILL.md。SKILL.md 是操作手册而非百科：
 | 写作剧本 | references/paper-writing-playbook-zh.md | 从主张到对抗式通读的六阶段门禁、失败分类、导演提示词 |
 | 中文词性审计 | references/chinese-pos-expression-audit-zh.md | 六课法：划关系、两种读法、疑点路由、最小改法；附病征清单 |
 | 同行评审与回复 | references/peer-review-and-response-zh.md | 十二轴、严重度模型、审稿人配置、四段式报告、二十一种策略、八种状态 |
+| 作者研究论文标准 | references/research-story-contract-zh.md | 标题、A1–A4 摘要、I1–I3 引言、发现式结果标题、B/Q/D/O/I 段落；发布前检查与审计工具 |
 | 数据与 HTML | references/html-and-data-verification.md | 全文修订、数据真实性、计算核验 |
 | 专题 | seal-project.md、translation-validation.md、dimension-annotation.md | SEAL 术语、回译、注释 |
 | 提示词 | references/academic-prompt-zh.md | 可复用中文任务提示词 |

@@ -1,6 +1,8 @@
 # Manuscript production: complete drafts, revisions and formatting
 
-Version 1.2.9.4 (2026-12-02). Read when the task is to produce a complete manuscript or section, rebuild a paper's architecture, convert/format a manuscript, or prepare a submission package. This file integrates the nature-skills writing system with the corpus-calibrated standards in SKILL.md.
+Version 1.1.0; updated 2026-11-23. Read when the task is to produce a complete manuscript or section, rebuild a paper's architecture, convert/format a manuscript, or prepare a submission package. This file integrates the nature-skills writing system with the corpus-calibrated standards in SKILL.md.
+
+For original research, read research-story-contract.md and use ../assets/templates/research-story-audit.md. These govern the narrative in both languages and take precedence over inconsistent style examples.
 
 ## 1. Deliverable modes and routing
 
@@ -51,29 +53,16 @@ Drafting order for a research paper: Results → Introduction and Conclusion →
 ## 5. Section playbooks
 
 ### Title
-Concrete and searchable: system/object + capability/action + application/consequence. 8–12 words is typical; Nature titles are compact noun phrases. Avoid grant-style aims ("Toward…", "A study of…"), unverified "first", slogans and unexplained jargon. Generate 3–5 alternatives spanning declarative, finding-led and (rarely) question forms; mark the most defensible; verify any quantitative claim.
+Choose the scientific question, concrete result or surprising distinction that the paper resolves. Remove routine implementation and technical-plan phrasing. Keep the study system and essential scope. Test the strongest alternative explanation against the proposed wording. A question without a demonstrated answer fails.
 
 ### Abstract
-Nature research: ~200 words, 7–8 sentences, staged as broad field → sharper background → exact problem → "Here we show" main result → what the result changes (2–3 sentences) → bounded broader context. Science research: ~125 words, 5–6 sentences, ending on consequence. Never begin with "Here we show" before enough context; never end with a generic promise.
-
-Nature summary paragraph internal logic (use when drafting or rebuilding a Nature abstract):
-1. 1–2 sentences field context understandable to a non-specialist.
-2. 2–3 sentences specific background and the minimum concepts needed.
-3. One unmistakable gap sentence.
-4. One main-result sentence with "Here we show" or equivalent.
-5. 2–3 sentences interpreting what the result changes, not listing more results.
-6. 1–2 sentences broader context, anchored in the evidence.
-7. Optional 2–3 sentences wider perspective; total may reach ~250–300 words only when the journal allows.
-
-For empirical research at other venues, build from the problem and gap to the approach, the main result with its number and comparator, then the implication. For a discipline-level theory Perspective, state what existing approaches explain, what relation remains to be formalised, and how that relation would change a decision under the stated assumptions. Use §13 of nature-perspective-production.md for the worked example and full-text review. Draft the abstract last.
+Use four layers in the journal’s permitted format: (A1) background, stakes and exact open question; (A2) core insight or hypothesis and one sentence explaining the study design it motivates; (A3) 2–3 sentences on the decisive results, approximately a third of the abstract, usually 1–2 interpretable numerical anchors; (A4) one conclusion answering the question and one consequence for the field. Preserve evidence-changing limitations. Do not transplant the flagship Nature summary format into all journals.
 
 ### Introduction
-Controlled funnel: field stake → bottleneck in existing practice → prior work and what it has/has not solved → remaining capability gap → present study as the direct response. Four paragraphs is typical. Explain the transition from "what is known" to "what this paper does" explicitly. Cite to position, not to demonstrate breadth. Do not summarize results or numbers in detail; the final paragraph previews the contribution and approach.
-
-Common variants (state which you use): task-then-application; application-first; general-to-specific; open-with-challenge; novel-task-challenge-decomposition; technical-challenge; pipeline/module framing.
+Use exactly three linked paragraphs by default. I1 explains the origin of the puzzle, what has already been established and the precise gap. I2 identifies the source of the new perspective and why a specific comparison is newly possible. I3 gives the central proposition, study system and decisive comparison without outcomes. Cite prior work for the role it performs in the argument.
 
 ### Results / Experiments
-Evidence ladder: system/workflow validation → main result → fair baseline comparison → mechanism/ablation → application/generalization → stress tests/failure modes. Each subsection opens with the question, then the design, then the observation with quantitative support, then the inference. Use past tense for what was observed; keep interpretation short unless deliberately transitioning to Discussion. Every major claim needs comparison, ablation or stress-test evidence; mark unsupported claims as follow-up needs rather than drafting around them. Do not hide a main-text result in supplementary material; do not repeat every visual detail from the figure.
+Write informative, finite, result-bearing subheadings and apply the five-function contract to each substantive paragraph. Map B = background, Q = why this particular question, D = what was done and against what, O = observation with the reader’s needed evidence, I = meaning within scope. Use examples and exceptions where needed; remove procedural inventories. See results-heading-language.md and results-architecture.md.
 
 ### Discussion
 Interpret, do not re-summarize: central advance → what the evidence means → rival explanations → relation to prior work (support/revise/complicate) → specific limitations and where the claim stops → what is now testable or usable. Hedge where interpretation requires it; do not promote "consistent with" to "demonstrates". Limitations must name the actual condition/dataset, not generic modesty. End on a concrete opportunity or open measurement, not praise.
@@ -107,7 +96,7 @@ Group prior work by approach or assumption, not paper by paper; state what each 
 | Science Research Article | ~125 words, 5–6 sentences | Results-led; no strict page model | 4–6 main figures | Journal style |
 | Science Review | ~120 words | Synthesis with framework | 3–4 figures | Journal style |
 | Science Perspective | One-sentence teaser (~11 words) | Short argumentative essay | 0–2 | Selective |
-| Nature Communications | ~150 words, broad readership | Flexible | 4–8 | Journal style |
+| Nature Communications Article | ≤200 words, no citations | Aim ≤5,000 main and <3,000 Methods | Up to 10, scaled to length | Aim ≤70, title ≤15 words; check current guide |
 
 Use the target journal's current guide, not a remembered limit, when compliance is requested.
 
@@ -146,6 +135,7 @@ Citation management: verify title, authors, year, venue, DOI and publication sta
 ## 11. Adversarial self-review before submission
 
 Answer with explicit evidence from the manuscript; mark pass / needs revision / needs new data:
+- **Author structure**: complete the title test, A1–A4, I1–I3 and B/Q/D/O/I on each Results paragraph. Recheck the same question across sections.
 - **Contribution**: what new knowledge? Is the failure case meaningful? Is the idea non-obvious? Is the gain surprising rather than predictable? Which novelty type applies?
 - **Writing clarity**: could a knowledgeable reader reproduce the method? Is every module's motivation explicit? Are terms and notation consistent? Does each paragraph carry one message?
 - **Empirical strength**: are gains meaningful against strong baselines, consistent across datasets/settings, and honestly bounded by failure cases?

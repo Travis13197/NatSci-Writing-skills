@@ -1,6 +1,8 @@
 # Nature 章节技艺：摘要、引言、结果与讨论
 
-版本 1.2.1；更新日期 2026-11-23。撰写或重建 Nature 风格研究论文四个核心章节时阅读。本文提炼语料来源的 Nature 章节指导；期刊要求与论文证据始终优先。配合 manuscript-production-zh.md、main-text-and-information-architecture-zh.md 与 journal-style-evidence-zh.md。
+版本 1.2.1（作者修订提示，2026-12-26）。撰写或重建 Nature 风格研究论文四个核心章节时阅读。本文提炼语料来源的 Nature 章节指导；期刊要求与论文证据始终优先。
+
+**作者修订优先。** 标题、摘要（A1–A4）、引言（I1–I3）、结果（发现式标题＋逐段 B/Q/D/O/I）以 references/research-story-contract-zh.md 为准；本文件中与契约不一致的旧写法（例如以名词短语作结果标题、把摘要写成压缩引言）在原创研究论文中不再适用。配合 manuscript-production-zh.md、main-text-and-information-architecture-zh.md 与 journal-style-evidence-zh.md。
 
 ## 一、摘要：最短证据链
 

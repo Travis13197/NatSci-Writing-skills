@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.2.0 — 2026-12-26
+
+- Author research standard: research-story-contract.md, author-release-checks.md, research-story-audit.md, check_research_story.py; author revisions of results-heading-language, results-architecture, nature-section-craft, manuscript-production, manuscript-outline, editorial-audit; SKILL author block and sections 19/20.
+
 ## 1.5.0.0 — 2026-12-12
 
 - chinese-pos-expression-audit.md rewritten to the six-lesson method: five steps, six lessons, five argument checks, output format; section 23 rewritten.

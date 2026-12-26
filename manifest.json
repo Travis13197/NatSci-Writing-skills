@@ -3,29 +3,29 @@
  "author": "Chuanyang Liu",
  "license": "NatSci-Writing-skills Non-Commercial License 1.0",
  "third_party": "nature-skills by Yuan Yizhe (Apache-2.0)",
- "version": "1.5.0.0",
- "generated": "2026-12-12",
+ "version": "1.5.2.0",
+ "generated": "2026-12-26",
  "skills": [
   {
    "name": "natsci-writing",
    "language": "en",
-   "version": "1.5.0.0",
-   "references": 42,
-   "templates": 23,
+   "version": "1.5.2.0",
+   "references": 44,
+   "templates": 24,
    "code_files": 2
   },
   {
    "name": "natsci-writing-zh",
    "language": "zh",
-   "version": "1.5.0.0",
-   "references": 42,
-   "templates": 23,
+   "version": "1.5.2.0",
+   "references": 44,
+   "templates": 24,
    "code_files": 2
   }
  ],
  "totals": {
-  "files": 192,
-  "bytes": 1750346
+  "files": 200,
+  "bytes": 1825240
  },
  "files": [
   {
@@ -45,13 +45,13 @@
   },
   {
    "path": "CHANGELOG.md",
-   "bytes": 39676,
-   "sha256": "773996c0bd5e557cf69471498954eb05c4912ce1201ff8ccf2d4561f9dccc160"
+   "bytes": 41084,
+   "sha256": "2f8f166a4d2d052b74c5e68a13a6d99927aeeae5d6baa2a5e429989a65f8c3dc"
   },
   {
    "path": "CITATION.cff",
    "bytes": 1066,
-   "sha256": "cf252bf3a2d52cab2f5ff63b601546d76c62ba9dc86afe1250950a705c9fb53d"
+   "sha256": "b56c905dde036ad6173cf214a3df99937aaebe83e25bb73b84a401e225b636b5"
   },
   {
    "path": "LICENSE",
@@ -80,13 +80,13 @@
   },
   {
    "path": "README.md",
-   "bytes": 25983,
-   "sha256": "b8fc8912ee5c9f7c80eb3eee5d73d6bab6348a89f823797d3d071176b0e423af"
+   "bytes": 26599,
+   "sha256": "20ee637a40745c2743bedee4a41b5fd6f2a6a9bf5ecfbe82598fb4fca9b0ffbd"
   },
   {
    "path": "README.zh-CN.md",
-   "bytes": 13110,
-   "sha256": "a88fd5b1a35c21d8d4fe2cc76efae7ce33384a149f5d5c11d8f00a74f46ce9d9"
+   "bytes": 13374,
+   "sha256": "8191c1c24d60b2aa92522ced3e4f8f2ee388886125b20e44217a3b8f0cd9c444"
   },
   {
    "path": "RELEASE_NOTES_v1.3.0.0.md",
@@ -104,29 +104,34 @@
    "sha256": "3dcbe7237c3316706e6b817a60a37f009c020181a91c6bc2b4577dd45bb23f6f"
   },
   {
+   "path": "RELEASE_NOTES_v1.5.2.0.md",
+   "bytes": 1876,
+   "sha256": "bba24f31d572a5e94ab124368d957accfb968a37cfa9c9748fb95f7cb25e851a"
+  },
+  {
    "path": "VERSION",
    "bytes": 9,
-   "sha256": "c4b7a196041271f01be220e946a299df63eaa65c03e6ba474ea9314a501c42b3"
+   "sha256": "cdb1d3a6332eeee06e83c97e4f7746e5ad1626e2cbd7b03046a0cde0d15e650b"
   },
   {
    "path": "docs/ARCHITECTURE.md",
-   "bytes": 11041,
-   "sha256": "d7484bff0e8d6fbbb68f107eef1e887b8c7bc9628ca694ee2ba4241b4b214ae7"
+   "bytes": 11226,
+   "sha256": "8e914cb4d20e9a30ed35751fd732b82149606cb673dc0d01f024488d766f4ef4"
   },
   {
    "path": "docs/ARCHITECTURE.zh-CN.md",
-   "bytes": 9636,
-   "sha256": "d6f48af0fc2e8d9156a6f0375bb8590a4f8d1a63165622a3336f762f8e084c14"
+   "bytes": 9828,
+   "sha256": "95a7707aac4aaedea47728e7c6365b397055a32a597e86879fdbb69bf0c3601c"
   },
   {
    "path": "docs/COVERAGE-AUDIT.md",
    "bytes": 12262,
-   "sha256": "5b4b764d3a6ea2cd92806683074ebaf3d447ff14fbc48293824ff119a659a1de"
+   "sha256": "2c86251f6b5fb5122cefd2a0a7def8f434cd34a3b65baf5f8eef80c0102350dc"
   },
   {
    "path": "docs/COVERAGE-AUDIT.zh-CN.md",
    "bytes": 11069,
-   "sha256": "3b5248bc39eb41940af4d75949629bba8fbd75bf55af8fb0c611256e4747fcd9"
+   "sha256": "cb0536ca22753c8a17f6c8e87b422ff92f03f844c7cb4343d20607798b42b5ce"
   },
   {
    "path": "docs/MIGRATION.md",
@@ -200,18 +205,18 @@
   },
   {
    "path": "skills/natsci-writing-zh/CHANGELOG.md",
-   "bytes": 11658,
-   "sha256": "bd07e12cd6331ae4c714aed250c8dde453ab278fbf3c3a1ecc84e486aaf3c93c"
+   "bytes": 11910,
+   "sha256": "bf714961d854a5c27d68c1e1d167a339b06e90e0c83da90371569876964c6a50"
   },
   {
    "path": "skills/natsci-writing-zh/SKILL.md",
-   "bytes": 71170,
-   "sha256": "bdb4b3c07373598fdaacebef91e812eabf5398a63d7f2a26865798d6bd189286"
+   "bytes": 72915,
+   "sha256": "1e4fd1aaa09dd2c3999bedc57bfbbacc30c5293ec98500f9f608c3ac85ca39f1"
   },
   {
    "path": "skills/natsci-writing-zh/VERSION",
    "bytes": 8,
-   "sha256": "349488e17edb030aa83b2e3042524270cb752ba54e117cdbfcdd5529c97dbf4c"
+   "sha256": "26f394fa126ea9b349100c5dbaf4228bac5c1e6501b2d3d281d490129a15da23"
   },
   {
    "path": "skills/natsci-writing-zh/assets/code/figure_python.py",
@@ -319,6 +324,11 @@
    "sha256": "16f4c8fc5a71be8acdd24a5f9bc36e8e0f62fadcf2e0ded8ece4091fc3d79451"
   },
   {
+   "path": "skills/natsci-writing-zh/assets/templates/research-story-audit.md",
+   "bytes": 7320,
+   "sha256": "da8efc8215bdfb41179f0fca877b2ee37799f16dafe16f03bd2c6a2c32267363"
+  },
+  {
    "path": "skills/natsci-writing-zh/assets/templates/response-letter.md",
    "bytes": 1397,
    "sha256": "3e77a3163dcce9823fba3b323fd70bed5b34e67675349c9e6a34f722ae61045c"
@@ -357,6 +367,11 @@
    "path": "skills/natsci-writing-zh/references/ai-use-and-writing-integrity-zh.md",
    "bytes": 10934,
    "sha256": "0e8c413e70dd4465dc36562f9a90c30676d08e3e66fcc480b53360b2371e6696"
+  },
+  {
+   "path": "skills/natsci-writing-zh/references/author-release-checks-zh.md",
+   "bytes": 5039,
+   "sha256": "b641836de7cc91c852cb3fb38d2cd6d0e012969f53841791b41a952bc638b46a"
   },
   {
    "path": "skills/natsci-writing-zh/references/biological-semantic-clarity-zh.md",
@@ -455,8 +470,8 @@
   },
   {
    "path": "skills/natsci-writing-zh/references/manuscript-production-zh.md",
-   "bytes": 13608,
-   "sha256": "c4fa6b8139f925c0d6b716204fa16c83e280f521d1dc184ac6d8f7df2f8a28f8"
+   "bytes": 13983,
+   "sha256": "48b21dd3fbb9517186c8299a2c11ee90a8fd22cce9fd7e0b245c91d5c2f9458c"
   },
   {
    "path": "skills/natsci-writing-zh/references/mirror-world-case-study-zh.md",
@@ -470,8 +485,8 @@
   },
   {
    "path": "skills/natsci-writing-zh/references/nature-section-craft-zh.md",
-   "bytes": 5616,
-   "sha256": "729c34539c7ad51a1d6ecd96ac9d7d75e76c96359fb291f8d052159ce44550fc"
+   "bytes": 5963,
+   "sha256": "5ab66bdca0a44f9e4c1fcdbcd5251daccc89e22f4425f9ca63f3faab767f5937"
   },
   {
    "path": "skills/natsci-writing-zh/references/panel-layout-and-letter-placement.md",
@@ -504,14 +519,19 @@
    "sha256": "b17cc9638dc797e5b40e3024f6bc25824d8717c89e92533a6ced87421cc46e75"
   },
   {
+   "path": "skills/natsci-writing-zh/references/research-story-contract-zh.md",
+   "bytes": 12687,
+   "sha256": "c83c6cc76544a02829a9de728167fd0f1ab4792ebaba44877645fc267654b3b7"
+  },
+  {
    "path": "skills/natsci-writing-zh/references/results-architecture-zh.md",
-   "bytes": 2140,
-   "sha256": "484eeb568d12a58ec898fc45ecbf9cbc8e39c3adcc2b39b08633d1eea4aa11d8"
+   "bytes": 2052,
+   "sha256": "9ed60272c045dab98e37c7cc3676c9304f99046303784053c92397e91ebd1441"
   },
   {
    "path": "skills/natsci-writing-zh/references/results-heading-language-zh.md",
-   "bytes": 2006,
-   "sha256": "96b5f1233918e87d4e40218621248ab1075c2dc70d86f6e8bcc99eb761886575"
+   "bytes": 2198,
+   "sha256": "870ccc955cb162a3385acf68cdf71bc088590d5c9ad4974ff5ba19ca5f658120"
   },
   {
    "path": "skills/natsci-writing-zh/references/revision-and-response-zh.md",
@@ -550,18 +570,18 @@
   },
   {
    "path": "skills/natsci-writing/CHANGELOG.md",
-   "bytes": 11066,
-   "sha256": "67badc25524438c85db33811b3ed1886a30c757ae82770ba4bb20ab6a2fde398"
+   "bytes": 11419,
+   "sha256": "01c50873c3ef04fa721a08185f8207f64d9b9dce7e2ec5a3e1b2666ef1e64d7a"
   },
   {
    "path": "skills/natsci-writing/SKILL.md",
-   "bytes": 80098,
-   "sha256": "722753fa7c1475fef9d021feb910779207572574d1360f62e2643fc9624ae990"
+   "bytes": 82304,
+   "sha256": "b59b9358c8fb4f9e91ae3c86a66cab77638966529990fe38657641602e442f0a"
   },
   {
    "path": "skills/natsci-writing/VERSION",
    "bytes": 9,
-   "sha256": "c4b7a196041271f01be220e946a299df63eaa65c03e6ba474ea9314a501c42b3"
+   "sha256": "cdb1d3a6332eeee06e83c97e4f7746e5ad1626e2cbd7b03046a0cde0d15e650b"
   },
   {
    "path": "skills/natsci-writing/assets/code/figure_python.py",
@@ -655,8 +675,8 @@
   },
   {
    "path": "skills/natsci-writing/assets/templates/editorial-audit.md",
-   "bytes": 1151,
-   "sha256": "bc973e66eaf3b193a727d621483b0050f99883f4a96148d58e77af8a82712e3b"
+   "bytes": 1781,
+   "sha256": "60f731cc98b27e65213a408c027c6471961b09eed90f918fdb7228b07fd820dc"
   },
   {
    "path": "skills/natsci-writing/assets/templates/figure-caption.md",
@@ -685,8 +705,8 @@
   },
   {
    "path": "skills/natsci-writing/assets/templates/manuscript-outline.md",
-   "bytes": 1937,
-   "sha256": "2f0942f78eeb0f6f24e8c94fbd2e72acfd1f097f8047576867d9ed16e7309776"
+   "bytes": 2696,
+   "sha256": "bb748a2016eac50b5ec7fd785696d9cc39649fddae13e898e4cee7fedf380232"
   },
   {
    "path": "skills/natsci-writing/assets/templates/perspective-manuscript-outline.md",
@@ -702,6 +722,11 @@
    "path": "skills/natsci-writing/assets/templates/reporting-and-statistics-checklist.md",
    "bytes": 1431,
    "sha256": "e89766dd97468a738a4f8da9aa738b330b1994429c2cae3ab7aece5e6dedfbbb"
+  },
+  {
+   "path": "skills/natsci-writing/assets/templates/research-story-audit.md",
+   "bytes": 7320,
+   "sha256": "da8efc8215bdfb41179f0fca877b2ee37799f16dafe16f03bd2c6a2c32267363"
   },
   {
    "path": "skills/natsci-writing/assets/templates/response-letter.md",
@@ -742,6 +767,11 @@
    "path": "skills/natsci-writing/references/ai-use-and-writing-integrity.md",
    "bytes": 13949,
    "sha256": "d33a4a37f9a0d58ff3a1db18fe20cc464a8981b397bf6ecf7ca7ea7ddcb054bc"
+  },
+  {
+   "path": "skills/natsci-writing/references/author-release-checks.md",
+   "bytes": 6454,
+   "sha256": "b650ec328c38471e88c92191733e1898a2a0b4a00f922ceed4cf25549455f42c"
   },
   {
    "path": "skills/natsci-writing/references/chinese-pos-expression-audit.md",
@@ -835,8 +865,8 @@
   },
   {
    "path": "skills/natsci-writing/references/manuscript-production.md",
-   "bytes": 15997,
-   "sha256": "76ceffa786ef6d6615739d5ec717205d6542e6491fafd237a459981aa54d79cf"
+   "bytes": 14925,
+   "sha256": "41325e945d474668370db85e9f154eecfdce4ee457b9bf0eccac703c271fe64b"
   },
   {
    "path": "skills/natsci-writing/references/mirror-world-case-study.md",
@@ -850,8 +880,8 @@
   },
   {
    "path": "skills/natsci-writing/references/nature-section-craft.md",
-   "bytes": 7965,
-   "sha256": "15affad07a4d091c4beaa3a3038488709b72864edd6e645c7396ae8a45cb3b52"
+   "bytes": 7393,
+   "sha256": "50eee523fa7eb53c73e8f28ff49d6d0ab01683e6ea4a9dcd9fbae716ad96ed86"
   },
   {
    "path": "skills/natsci-writing/references/panel-layout-and-letter-placement.md",
@@ -889,14 +919,19 @@
    "sha256": "b17cc9638dc797e5b40e3024f6bc25824d8717c89e92533a6ced87421cc46e75"
   },
   {
+   "path": "skills/natsci-writing/references/research-story-contract.md",
+   "bytes": 16885,
+   "sha256": "935173f31354328861ec7fabc741770eb7b4a1c341ec734e239403e588544b6b"
+  },
+  {
    "path": "skills/natsci-writing/references/results-architecture.md",
-   "bytes": 2713,
-   "sha256": "292666e91c533afa292d74cf2fc0ae49a37e23b3d9ca49fc58d0def6b7f8e688"
+   "bytes": 3485,
+   "sha256": "c4c7e3d68837dde386551e5c77524bc75338f37a34552d99b0c6716125a19413"
   },
   {
    "path": "skills/natsci-writing/references/results-heading-language.md",
-   "bytes": 2334,
-   "sha256": "a9e45d8c0813ab5fc9e0b2ab259839fbbeabd79b3a993a697a4be8384bd92bfc"
+   "bytes": 2535,
+   "sha256": "a22558db9fa0a9b593f817455c9950d1d3b4e8d8cc99102849fdfeb59eddfbb9"
   },
   {
    "path": "skills/natsci-writing/references/revision-and-response.md",
@@ -952,6 +987,11 @@
    "path": "tools/check_prose_style.py",
    "bytes": 20744,
    "sha256": "cc0b96409d17074d8aa5644a5878a5092d32ee139407e608aa17ae67b35d1ccc"
+  },
+  {
+   "path": "tools/check_research_story.py",
+   "bytes": 8548,
+   "sha256": "e94989771e3413f1b88b0f0bbd1ec1b8c8037cefe53a85997e5761a3d4710996"
   },
   {
    "path": "tools/fetch_journal_templates.py",

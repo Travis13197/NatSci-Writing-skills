@@ -8,7 +8,9 @@ In [system/problem], we show [advance] using [approach], supported by [evidence]
 
 ## 2. Manuscript metadata
 
-- Working title:
+- Title candidates: central question / supported finding / unexpected distinction:
+- Chosen title and evidence paragraph that answers it:
+- Study scope retained when the method is removed:
 - Target journal / article type:
 - Audience (field + neighbouring field):
 - Word budget:
@@ -23,14 +25,24 @@ In [system/problem], we show [advance] using [approach], supported by [evidence]
 - Boundary of the claim:
 - Reader lead question: relevance / novelty / trust / reuse / meaning
 
-## 4. Paragraph map
+## 4. Paragraph map | Use research-story-audit.md in parallel
 
-| Section | Paragraph | Job (context/gap/approach/result/comparison/mechanism/implication/limitation) | Evidence | Figure |
-|---|---|---|---|---|
-| Abstract | 1 | | | |
-| Introduction | 1 | | | |
-| Results | 1.1 | | | |
-| Discussion | 1 | | | |
+| Unit | Task | Evidence or discriminator | Where answered |
+|---|---|---|---|
+| A1 | stakes → exact gap | | |
+| A2 | insight → one design sentence | | |
+| A3 | 2–3 sentences, ~1/3, 1–2 quantitative anchors | | |
+| A4 | one answer and one field consequence | | |
+| I1 | context, prior work, unresolved relation | | |
+| I2 | intellectual source, new possibility | | |
+| I3 | proposition, design, scope, no findings | | |
+| Discussion | central meaning, alternatives, boundary, next test | | |
+
+| Full Results finding | Paragraph | Background | Motivation | Design | Observation + source | Inference + scope |
+|---|---|---|---|---|---|---|
+| | R1.1 | | | | | |
+
+Add a row for EVERY paragraph, including controls and follow-up evidence. No blank cells in a complete draft.
 
 ## 5. Evidence map
 

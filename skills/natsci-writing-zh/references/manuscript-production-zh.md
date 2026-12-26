@@ -1,6 +1,8 @@
 # 完整论文生产：初稿、修订与格式
 
-版本 1.2.9.4（2026-12-02）。用于从材料生成完整论文或章节、重建论文架构、转换或排版稿件、准备投稿包。本文件把 nature-skills 写作体系与 SKILL.md 中语料校准的标准整合为可执行流程。
+版本 1.2.9.4（2026-12-02；作者修订提示 2026-12-26）。用于从材料生成完整论文或章节、重建论文架构、转换或排版稿件、准备投稿包。本文件把 nature-skills 写作体系与 SKILL.md 中语料校准的标准整合为可执行流程。
+
+**作者修订优先。** 原创研究的标题、摘要、引言与结果四节，先读 references/research-story-contract-zh.md；与其中不一致的旧摘要流程（如先写 Here we show 再扩展）按契约执行的 A1–A4 结构改写。发布前用 assets/templates/research-story-audit.md 与 tools/check_research_story.py。
 
 ## 一、交付模式与路由
 

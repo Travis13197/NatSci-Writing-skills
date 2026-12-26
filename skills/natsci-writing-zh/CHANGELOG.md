@@ -1,5 +1,9 @@
 # 变更记录
 
+## 1.5.2.0 — 2026-12-26
+
+- 作者研究论文标准：research-story-contract-zh.md、author-release-checks-zh.md、research-story-audit.md、结果标题与结果架构两份参考改写；SKILL 作者写作标准与十九、二十节改写。
+
 ## 1.5.0.0 — 2026-12-12
 
 - chinese-pos-expression-audit-zh.md 改写为六课法：五步、六课、说理文五条检查、输出格式；第二十三节同步改写。

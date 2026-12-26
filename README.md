@@ -1,7 +1,7 @@
 # NatSci-Writing-skills  |  A production system for Nature/Science-level papers and figures
 
 **Author:** Chuanyang Liu  |  作者：Chuanyang Liu  
-**Version:** 1.5.0.0  |  版本：1.5.0.0  
+**Version:** 1.5.2.0  |  版本：1.5.2.0  
 **Citation:** a related paper is in preparation; please cite it and this repository when you use the skills.  |  引用：相关论文正在准备，使用本技能时请引用该论文与本仓库。
 
 You have data, figures and a claim, and the manuscript still needs an argument that survives review, evidence where readers can find it, figures that carry the paper, a journal format that matches the target, and prose that does not read as generated. This package organises those jobs into one production system for Nature/Science-level work in life science, biotechnology, bioinformatics, AI-for-science, and the mathematical and physical sciences.  |  你手上有数据、图和一个主张，但稿件还需要经得起审稿的论证、读者能找到的证据、能承载论文的图、与目标期刊一致的格式，以及不读起来像生成的文字。本包把这些工作组织成一套针对 Nature/Science 级别稿件的生产系统，覆盖生命科学、生物技术、生物信息学、AI-for-science，以及数理学科。
@@ -22,8 +22,8 @@ Everything runs from the folder: references, templates, journal specs and script
 
 | Skill | Language | Version | References | Templates | Folder |
 |---|---|---|---|---|---|
-| natsci-writing | English | 1.5.0.0 | 42 | 23 | skills/natsci-writing/ |
-| natsci-writing-zh | 中文 | 1.5.0.0 | 40 | 20 | skills/natsci-writing-zh/ |
+| natsci-writing | English | 1.5.2.0 | 44 | 24 | skills/natsci-writing/ |
+| natsci-writing-zh | 中文 | 1.5.2.0 | 40 | 20 | skills/natsci-writing-zh/ |
 
 ## What it can do  |  Skill 能做什么
 
@@ -31,6 +31,7 @@ Everything runs from the folder: references, templates, journal specs and script
 
 - **Write a complete manuscript.** Title, abstract, introduction, results, discussion, methods, references, legends, statements, supplementary list and change log, in one pass.  |  一次交付整篇：标题、摘要、引言、结果、讨论、方法、参考文献、图注、声明和补充材料清单。
 - **Write to a field register.** Life science, AI/computer science, mathematics and physics each have their own evidence unit, verb ceiling, definition duty and assumed reader; the register decides what the sentence may claim.  |  按学科语域写：生命科学、人工智能/计算机、数学、物理各有自己的证据单位、动词上限、定义义务与假定读者；语域决定这句话能主张什么。
+- **Write to the author research standard.** Title as a question or a supported insight, four-layer abstract (A1-A4), three-paragraph introduction (I1-I3), Results headings as complete findings and every paragraph supplying background, motivation, design, observation and interpretation; audit with research-story-audit.md and check_research_story.py.  |  按作者研究论文标准写：标题提问或给洞见、四层摘要 A1–A4、三段引言 I1–I3、结果标题写完整发现、每段独立给出背景/动机/设计/观察/解释；用审计表与结构检查工具复核。
 - **Follow the production playbook.** Six gated stages take one claim to a submitted file: claim, evidence map, outline, paragraph contracts, sentence pass, assembly and adversarial read.  |  按生产剧本走：从一条主张到可投文件，六道门依次是主张、证据表、提纲、段落契约、句子层、组装与对抗式通读。
 - **Produce a Nature Perspective.** Six-section architecture, evidence ledger, full paragraphs, key-sentence bolding, three conceptual figures plus a box, a bilingual manuscript and a journal-formatted package.  |  写完整 Perspective：六节结构、证据台账、整段正文、关键句加粗、三幅概念图加一个 Box、中英双语与期刊格式。
 - **Write a field-level theory Perspective.** State which design decisions a theory informs and which relation supports the judgement. The SynBioMath example traces the authorized abstract storyline through cellular task, parts, assembled circuit, chassis and measured output; it separates comparable measurements, assembly prediction and portability, and sets falsifiable evidence requirements for geometric and decision claims. [English guide](skills/natsci-writing/references/nature-perspective-production.md)  |  **撰写学科级理论 Perspective。** 说明理论适用于哪类设计决策，哪条关系支持这个判断。SynBioMath 示例按授予的修订范围，把摘要主线贯穿细胞任务、元件、组装线路、底盘和实测输出；区分测量可比性、组装预测、可移植性，并为几何与决策主张规定可证伪证据。[中文写作与审读示例](skills/natsci-writing-zh/references/nature-perspective-production-zh.md)
@@ -113,8 +114,8 @@ Five ways to start:
 ## What is inside  |  包里有什么
 
 - **SKILL.md**: the operating manual with modes, standards, routing, registers and release gates (22 sections).  |  操作手册，写清交付模式、标准、路由、语域与发布门槛（22 节）。
-- **references/**: 42 English and 42 Chinese files covering editorial fit, innovation, main-text discipline, statistics, language taste, AI integrity, literature and citation, proofreading, Nature section craft, Perspective production, defensive writing, journal templates and assembly, results architecture and heading language, AI tone, discipline registers, the writing playbook, figure craft and project figure standards.  |  38 个英文、40 个中文参考文件，覆盖编辑契合、创新、正文纪律、统计、语言品味、AI 诚信、文献与引用、校对、Nature 章节写法、Perspective 生产、防御性写作、期刊模板与组装、结果章结构与标题语言、AI 腔、学科语域、写作剧本、图件技艺与项目图件规范。
-- **assets/templates/**: 23 working templates covering manuscript outline, figure contract, caption, response letter, data statements, terminology ledger, cover letter, innovation canvas, editorial audit, reporting checklist, figure evidence map, AI disclosure, search plan, delivery checklist, Perspective outline, editing log, conceptual-figure brief, AI-image provenance, AI negative checklist, the AI-tone prompt pack, the POS-expression audit worksheet, the review report and the revision task table.  |  20 个工作模板，覆盖论文提纲、图件合同、图注、回复信、数据声明、术语表、投稿信、创新画布、编辑审核、报告检查、图件证据地图、AI 披露、检索计划、交付清单、Perspective 提纲、编辑记录、概念图设计单、AI 图像溯源、AI 负面清单与去 AI 腔提示词包。
+- **references/**: 44 English and 44 Chinese files covering editorial fit, innovation, main-text discipline, statistics, language taste, AI integrity, literature and citation, proofreading, Nature section craft, Perspective production, defensive writing, journal templates and assembly, results architecture and heading language, AI tone, discipline registers, the writing playbook, figure craft and project figure standards.  |  38 个英文、40 个中文参考文件，覆盖编辑契合、创新、正文纪律、统计、语言品味、AI 诚信、文献与引用、校对、Nature 章节写法、Perspective 生产、防御性写作、期刊模板与组装、结果章结构与标题语言、AI 腔、学科语域、写作剧本、图件技艺与项目图件规范。
+- **assets/templates/**: 24 working templates covering manuscript outline, figure contract, caption, response letter, data statements, terminology ledger, cover letter, innovation canvas, editorial audit, reporting checklist, figure evidence map, AI disclosure, search plan, delivery checklist, Perspective outline, editing log, conceptual-figure brief, AI-image provenance, AI negative checklist, the AI-tone prompt pack, the POS-expression audit worksheet, the review report, the revision task table and the research-story audit.  |  20 个工作模板，覆盖论文提纲、图件合同、图注、回复信、数据声明、术语表、投稿信、创新画布、编辑审核、报告检查、图件证据地图、AI 披露、检索计划、交付清单、Perspective 提纲、编辑记录、概念图设计单、AI 图像溯源、AI 负面清单与去 AI 腔提示词包。
 - **assets/journal-templates/**: Nature and Science specs, generated .docx/.tex templates, the official-template importer notes and the source registry.  |  期刊模板目录：Nature 与 Science 规格、生成的 .docx/.tex 模板、官方模板导入说明与来源登记。
 - **assets/code/**: tested Python and R starters that draw a three-panel figure and export SVG/PDF/600-dpi raster.  |  已测试的 Python 与 R 脚本，能画三联图并导出 SVG/PDF/600 dpi 图。
 - **tools/**: validator, prose-style checker with metrics and gates, installer, manifest builder, journal template generator, manuscript assembler, format checker, template importer and CI.  |  校验器、带度量与门禁的文风检查器、安装器、manifest 生成器、期刊模板生成器、稿件组装器、格式检查器、模板导入器与 CI。
@@ -163,7 +164,7 @@ Field- or workflow-specific modules such as paper-to-patent, paper-to-PPT, paper
 
 ## Version, license, provenance and citation  |  版本、许可、来源与引用
 
-Current version: 1.5.0.0 (2026-12-12).  |  当前版本 1.5.0.0（2026-12-05），版本记录见 CHANGELOG.md。
+Current version: 1.5.2.0 (2026-12-12).  |  当前版本 1.5.2.0（2026-12-05），版本记录见 CHANGELOG.md。
 
 **License:** source-available and free for non-commercial academic, research and teaching use; copy, modify and redistribute with attribution. Commercial or profit-generating use requires a separate written license. See LICENSE.  |  源码可用，非商业的学术、科研与教学用途免费；可以复制、修改、再分发，需要署名。商业或盈利性用途需要单独书面许可，详见 LICENSE。
 
